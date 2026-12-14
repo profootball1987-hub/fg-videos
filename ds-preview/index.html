@@ -221,8 +221,8 @@
   100% { transform: translateY(840px) translateX(24px); opacity: 0; }
 }
 
-/* Navbar (exact ФГ pill navbar) */
-#ds-holidays .ds-nav { position: relative; z-index: 6; padding-top: 44px; }
+/* Navbar (exact ФГ pill navbar — sits cleanly BELOW the garland bulbs) */
+#ds-holidays .ds-nav { position: relative; z-index: 6; padding-top: 86px; }
 #ds-holidays .ds-nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 #ds-holidays .ds-brand { display: flex; align-items: center; gap: 12px; }
 #ds-holidays .ds-brand img {
@@ -244,7 +244,7 @@
 #ds-holidays .ds-pill-menu a { color: rgba(255,255,255,0.92); transition: color 0.18s; }
 #ds-holidays .ds-pill-menu a:hover { color: var(--gold); }
 #ds-holidays .ds-nav-right { display: flex; align-items: center; gap: 12px; }
-#ds-holidays .ds-phone { font-size: 15.5px; font-weight: 700; color: #fff; white-space: nowrap; margin-right: 32px; }
+#ds-holidays .ds-phone { font-size: 15.5px; font-weight: 700; color: #fff; white-space: nowrap; margin-right: 72px; }
 #ds-holidays .ds-phone:hover { color: var(--gold); }
 
 /* Hero Center Stack (exact ФГ airiness & typography) */
@@ -660,8 +660,9 @@
   #ds-holidays .ds-steps-viewport { width: 100vw; margin-left: calc(50% - 50vw); padding: 66px 0 14px; }
   #ds-holidays .ds-step-card { flex: 0 0 286px; width: 286px; padding: 0 18px 24px; }
   #ds-holidays .ds-hero { min-height: 680px; }
+  #ds-holidays .ds-nav { padding-top: 72px; }
   #ds-holidays .ds-brand-name { font-size: 14px; }
-  #ds-holidays .ds-phone { font-size: 13.5px; }
+  #ds-holidays .ds-phone { font-size: 13.5px; margin-right: 46px; }
   #ds-holidays .ds-animals-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 12px; }
   #ds-holidays .ds-reviews-track,
   #ds-holidays .ds-rules-grid,
