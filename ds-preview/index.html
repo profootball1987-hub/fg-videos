@@ -495,21 +495,32 @@
 #ds-holidays .ds-bento-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.45s ease; }
 #ds-holidays .ds-bento-item:hover img { transform: scale(1.04); }
 
-/* ================= 7. RULES (DARK ISLAND — EXACT ФГ) ================= */
-#ds-holidays .ds-rules-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 22px; }
+/* ================= 7. RULES (DARK ISLAND — EXACT ФГ STYLE WITH VECTOR REINDEER & HUSKY MASCOTS) ================= */
+#ds-holidays .ds-rules-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 24px; }
 #ds-holidays .ds-rule-card {
-  background: #fff; color: var(--ink); border-radius: 20px; padding: 28px 30px;
-  box-shadow: 0 16px 36px rgba(10, 24, 36, 0.22);
+  background: #fff; color: var(--ink); border-radius: 22px; padding: 34px 36px;
 }
-#ds-holidays .ds-rule-badge {
-  display: inline-flex; align-items: center; gap: 8px;
-  padding: 7px 16px; border-radius: 50px;
-  font-size: 14px; font-weight: 700; margin-bottom: 16px;
+#ds-holidays .ds-rule-head {
+  display: flex; align-items: center; gap: 16px; margin-bottom: 24px;
 }
-#ds-holidays .ds-rule-badge--ok { background: #E3F4EA; color: #1D6E42; }
-#ds-holidays .ds-rule-badge--no { background: #FCE8E6; color: #B42D2A; }
-#ds-holidays .ds-rule-list { list-style: none; display: flex; flex-direction: column; gap: 11px; font-size: 14.5px; color: var(--ink-soft); }
-#ds-holidays .ds-rule-list li { display: flex; align-items: flex-start; gap: 10px; }
+#ds-holidays .ds-rule-mascot {
+  width: 66px; height: 66px; flex-shrink: 0;
+}
+#ds-holidays .ds-rule-ribbon {
+  display: inline-block;
+  padding: 9px 22px;
+  font-size: 20px;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.15;
+  transform: rotate(-1.6deg);
+  border-radius: 4px;
+}
+#ds-holidays .ds-rule-ribbon--ok { background: #5D8A38; }
+#ds-holidays .ds-rule-ribbon--no { background: #EA4C55; }
+#ds-holidays .ds-rule-list { list-style: none; display: flex; flex-direction: column; gap: 16px; font-size: 15px; line-height: 1.48; color: var(--ink); }
+#ds-holidays .ds-rule-list li { display: flex; align-items: flex-start; gap: 13px; }
+#ds-holidays .ds-rule-bullet { width: 18px; height: 18px; flex-shrink: 0; margin-top: 3px; }
 
 /* ================= 8. FAQ ACCORDION (EXACT ФГ) ================= */
 #ds-holidays .ds-faq-list { max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 9px; }
@@ -1030,23 +1041,80 @@
 
         <div class="ds-rules-grid">
           <div class="ds-rule-card">
-            <div class="ds-rule-badge ds-rule-badge--ok">💚 Так можно:</div>
+            <div class="ds-rule-head">
+              <!-- Happy Northern Reindeer Vector Mascot -->
+              <svg class="ds-rule-mascot" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                <path d="M26 28 C21 19 18 13 14 9 M22 18 C26 14 28 11 29 7 M19 21 C14 21 11 19 8 17" stroke="#5D8A38" stroke-width="4.5" stroke-linecap="round"/>
+                <path d="M54 28 C59 19 62 13 66 9 M58 18 C54 14 52 11 51 7 M61 21 C66 21 69 19 72 17" stroke="#5D8A38" stroke-width="4.5" stroke-linecap="round"/>
+                <ellipse cx="18" cy="36" rx="8" ry="5" transform="rotate(-18 18 36)" fill="#5D8A38"/>
+                <ellipse cx="62" cy="36" rx="8" ry="5" transform="rotate(18 62 36)" fill="#5D8A38"/>
+                <rect x="17" y="25" width="46" height="46" rx="22" fill="#5D8A38"/>
+                <path d="M25 46 C25 36 33 33 40 37 C47 33 55 36 55 46 C55 57 47 64 40 64 C33 64 25 57 25 46 Z" fill="#FFFFFF"/>
+                <path d="M31 46 Q34 42 37 46" stroke="#5D8A38" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+                <path d="M43 46 Q46 42 49 46" stroke="#5D8A38" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+                <ellipse cx="40" cy="52" rx="4" ry="2.8" fill="#5D8A38"/>
+                <path d="M35 56 Q40 61 45 56" stroke="#5D8A38" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+              </svg>
+              <span class="ds-rule-ribbon ds-rule-ribbon--ok">Так можно:</span>
+            </div>
             <ul class="ds-rule-list">
-              <li><span>✓</span><span>Гладить хаски и кормить оленей выданным ягелем и кормом с открытой ладони</span></li>
-              <li><span>✓</span><span>Фотографировать и снимать видео (просим отключать вспышку рядом с животными)</span></li>
-              <li><span>✓</span><span>Одеваться по погоде в удобную тёплую обувь и приходить всей семьёй</span></li>
-              <li><span>✓</span><span>Заходить погреться в тёплый чум с чаем в любой момент прогулки</span></li>
+              <li>
+                <svg class="ds-rule-bullet" viewBox="0 0 20 20" fill="#5D8A38"><path d="M10 17.5s-6.8-4.4-8.3-8.2C.6 6.4 2.5 3.2 5.7 3.2c1.8 0 3.4 1 4.3 2.5.9-1.5 2.5-2.5 4.3-2.5 3.2 0 5.1 3.2 4 6.1-1.5 3.8-8.3 8.2-8.3 8.2z"/></svg>
+                <span>Гладить хаски и кормить северных оленей выданным ягелем на экскурсиях</span>
+              </li>
+              <li>
+                <svg class="ds-rule-bullet" viewBox="0 0 20 20" fill="#5D8A38"><path d="M10 17.5s-6.8-4.4-8.3-8.2C.6 6.4 2.5 3.2 5.7 3.2c1.8 0 3.4 1 4.3 2.5.9-1.5 2.5-2.5 4.3-2.5 3.2 0 5.1 3.2 4 6.1-1.5 3.8-8.3 8.2-8.3 8.2z"/></svg>
+                <span>Делать очаровательные фотографии и видео на память (без вспышки)</span>
+              </li>
+              <li>
+                <svg class="ds-rule-bullet" viewBox="0 0 20 20" fill="#5D8A38"><path d="M10 17.5s-6.8-4.4-8.3-8.2C.6 6.4 2.5 3.2 5.7 3.2c1.8 0 3.4 1 4.3 2.5.9-1.5 2.5-2.5 4.3-2.5 3.2 0 5.1 3.2 4 6.1-1.5 3.8-8.3 8.2-8.3 8.2z"/></svg>
+                <span>Наслаждаться зимней природой и одеваться тепло для прогулки</span>
+              </li>
+              <li>
+                <svg class="ds-rule-bullet" viewBox="0 0 20 20" fill="#5D8A38"><path d="M10 17.5s-6.8-4.4-8.3-8.2C.6 6.4 2.5 3.2 5.7 3.2c1.8 0 3.4 1 4.3 2.5.9-1.5 2.5-2.5 4.3-2.5 3.2 0 5.1 3.2 4 6.1-1.5 3.8-8.3 8.2-8.3 8.2z"/></svg>
+                <span>Заходить погреться в тёплый чум и пить горячий северный чай</span>
+              </li>
             </ul>
           </div>
 
           <div class="ds-rule-card">
-            <div class="ds-rule-badge ds-rule-badge--no">❤️‍🩹 Так нельзя:</div>
+            <div class="ds-rule-head">
+              <!-- Sad Husky Vector Mascot -->
+              <svg class="ds-rule-mascot" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                <path d="M19 36 L22 12 L36 25 Z" fill="#EA4C55" stroke="#EA4C55" stroke-width="3" stroke-linejoin="round"/>
+                <path d="M61 36 L58 12 L44 25 Z" fill="#EA4C55" stroke="#EA4C55" stroke-width="3" stroke-linejoin="round"/>
+                <path d="M23 31 L24 19 L32 27 Z" fill="#FFFFFF"/>
+                <path d="M57 31 L56 19 L48 27 Z" fill="#FFFFFF"/>
+                <circle cx="40" cy="48" r="24" fill="#EA4C55"/>
+                <path d="M22 50 C22 39 30 35 40 41 C50 35 58 39 58 50 C58 61 50 67 40 67 C30 67 22 61 22 50 Z" fill="#FFFFFF"/>
+                <path d="M30 47 L36 49" stroke="#EA4C55" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M50 47 L44 49" stroke="#EA4C55" stroke-width="2.4" stroke-linecap="round"/>
+                <ellipse cx="40" cy="54" rx="4.2" ry="3" fill="#EA4C55"/>
+                <path d="M35 62 Q40 58 45 62" stroke="#EA4C55" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+              </svg>
+              <span class="ds-rule-ribbon ds-rule-ribbon--no">Так нельзя:</span>
+            </div>
             <ul class="ds-rule-list">
-              <li><span>✕</span><span><strong>Приносить свою еду для животных</strong> (хлеб, сладости, овощи) — у оленей и хаски строгий рацион, чужой корм опасен для их здоровья</span></li>
-              <li><span>✕</span><span>Приезжать со своими домашними питомцами</span></li>
-              <li><span>✕</span><span>Пугать животных, бегать за ними, шуметь и тянуть за рога или шерсть</span></li>
-              <li><span>✕</span><span>Оставлять маленьких детей без присмотра рядом с вольерами</span></li>
-              <li><span>✕</span><span>Курить и употреблять алкоголь на территории фермы</span></li>
+              <li>
+                <svg class="ds-rule-bullet" viewBox="0 0 20 20" fill="#EA4C55"><path d="M9.4 17.3S2.6 13 1.2 9.2C.2 6.4 2.1 3.2 5.3 3.2c1.7 0 3.2.9 4.1 2.2L8.1 8.8l2.5 1.8-1.4 3.4.2 3.3zm1.2 0l.5-3.3 1.7-3.8-2.3-1.6 1.3-3.2c.9-1.3 2.4-2.2 4.1-2.2 3.2 0 5.1 3.2 4 6.1-1.4 3.8-8.2 8-9.3 8z"/></svg>
+                <span><strong>Кормить животных едой, которую привезли с собой</strong> — у оленей и хаски строгий рацион</span>
+              </li>
+              <li>
+                <svg class="ds-rule-bullet" viewBox="0 0 20 20" fill="#EA4C55"><path d="M9.4 17.3S2.6 13 1.2 9.2C.2 6.4 2.1 3.2 5.3 3.2c1.7 0 3.2.9 4.1 2.2L8.1 8.8l2.5 1.8-1.4 3.4.2 3.3zm1.2 0l.5-3.3 1.7-3.8-2.3-1.6 1.3-3.2c.9-1.3 2.4-2.2 4.1-2.2 3.2 0 5.1 3.2 4 6.1-1.4 3.8-8.2 8-9.3 8z"/></svg>
+                <span>Посещать ферму со своими домашними питомцами (собаки, кошки и пр.)</span>
+              </li>
+              <li>
+                <svg class="ds-rule-bullet" viewBox="0 0 20 20" fill="#EA4C55"><path d="M9.4 17.3S2.6 13 1.2 9.2C.2 6.4 2.1 3.2 5.3 3.2c1.7 0 3.2.9 4.1 2.2L8.1 8.8l2.5 1.8-1.4 3.4.2 3.3zm1.2 0l.5-3.3 1.7-3.8-2.3-1.6 1.3-3.2c.9-1.3 2.4-2.2 4.1-2.2 3.2 0 5.1 3.2 4 6.1-1.4 3.8-8.2 8-9.3 8z"/></svg>
+                <span>Пугать животных, шуметь, тянуть за рога и оставлять малышей без присмотра</span>
+              </li>
+              <li>
+                <svg class="ds-rule-bullet" viewBox="0 0 20 20" fill="#EA4C55"><path d="M9.4 17.3S2.6 13 1.2 9.2C.2 6.4 2.1 3.2 5.3 3.2c1.7 0 3.2.9 4.1 2.2L8.1 8.8l2.5 1.8-1.4 3.4.2 3.3zm1.2 0l.5-3.3 1.7-3.8-2.3-1.6 1.3-3.2c.9-1.3 2.4-2.2 4.1-2.2 3.2 0 5.1 3.2 4 6.1-1.4 3.8-8.2 8-9.3 8z"/></svg>
+                <span>Курить на территории (разрешено только в специально отведённом месте)</span>
+              </li>
+              <li>
+                <svg class="ds-rule-bullet" viewBox="0 0 20 20" fill="#EA4C55"><path d="M9.4 17.3S2.6 13 1.2 9.2C.2 6.4 2.1 3.2 5.3 3.2c1.7 0 3.2.9 4.1 2.2L8.1 8.8l2.5 1.8-1.4 3.4.2 3.3zm1.2 0l.5-3.3 1.7-3.8-2.3-1.6 1.3-3.2c.9-1.3 2.4-2.2 4.1-2.2 3.2 0 5.1 3.2 4 6.1-1.4 3.8-8.2 8-9.3 8z"/></svg>
+                <span>Распивать алкоголь и находиться на территории фермы в состоянии опьянения</span>
+              </li>
             </ul>
           </div>
         </div>
