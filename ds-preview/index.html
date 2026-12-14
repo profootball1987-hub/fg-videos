@@ -457,18 +457,38 @@
 }
 #ds-holidays .ds-cta-center { text-align: center; margin-top: 32px; }
 
-/* ================= 5. REVIEWS ================= */
+/* ================= 5. REVIEWS CAROUSEL (REAL 2GIS & YANDEX MAPS REVIEWS) ================= */
 #ds-holidays .ds-rating-pill {
   display: inline-flex; align-items: center; gap: 10px;
-  background: #fff; padding: 10px 20px; border-radius: 50px;
-  box-shadow: 0 8px 22px rgba(29, 55, 73, 0.09);
+  background: #fff; padding: 11px 22px; border-radius: 50px;
+  box-shadow: 0 8px 22px rgba(29, 55, 73, 0.08);
   margin-top: 16px; font-size: 14px; font-weight: 700; color: var(--slate-dark);
 }
 #ds-holidays .ds-stars { color: #E89B25; letter-spacing: 2px; font-size: 15px; }
-#ds-holidays .ds-reviews-track { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+#ds-holidays .ds-rev-headbar {
+  display: flex; align-items: center; justify-content: flex-end; gap: 10px; margin-bottom: 16px;
+}
+#ds-holidays .ds-rev-arrow {
+  width: 42px; height: 42px; border-radius: 50%;
+  border: 1.5px solid rgba(29, 55, 73, 0.2);
+  background: #fff; color: var(--slate-dark);
+  font-size: 18px; font-weight: 700;
+  display: inline-flex; align-items: center; justify-content: center;
+  transition: background 0.18s, color 0.18s, border-color 0.18s;
+}
+#ds-holidays .ds-rev-arrow:hover { background: var(--slate-dark); color: #fff; border-color: var(--slate-dark); }
+#ds-holidays .ds-reviews-track {
+  display: flex; gap: 18px;
+  overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+  padding-bottom: 8px; scrollbar-width: none;
+}
+#ds-holidays .ds-reviews-track::-webkit-scrollbar { display: none; }
 #ds-holidays .ds-review-card {
+  flex: 0 0 calc((100% - 54px) / 4);
+  min-width: 280px;
+  scroll-snap-align: start;
   background: #fff; border-radius: 18px; padding: 22px;
-  box-shadow: var(--card-shadow);
+  border: 1px solid rgba(29, 55, 73, 0.07);
   display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
 }
 #ds-holidays .ds-rev-top { display: flex; align-items: center; gap: 11px; }
@@ -480,8 +500,14 @@
 }
 #ds-holidays .ds-rev-name { font-weight: 700; font-size: 15px; color: var(--slate-dark); }
 #ds-holidays .ds-rev-meta { font-size: 12px; color: rgba(27,45,58,0.55); }
-#ds-holidays .ds-rev-text { font-size: 14px; line-height: 1.55; color: var(--ink-soft); }
-#ds-holidays .ds-rev-src { font-size: 12px; font-weight: 700; color: var(--slate-mid); padding-top: 10px; border-top: 1px solid var(--frost); }
+#ds-holidays .ds-rev-text { font-size: 14px; line-height: 1.54; color: var(--ink-soft); }
+#ds-holidays .ds-rev-foot {
+  display: flex; align-items: center; justify-content: space-between;
+  font-size: 12px; font-weight: 700; padding-top: 10px; border-top: 1px solid var(--frost);
+}
+#ds-holidays .ds-rev-badge-2gis { color: #1B9E3E; }
+#ds-holidays .ds-rev-badge-ym { color: #D93025; }
+#ds-holidays .ds-rev-verified { font-weight: 500; color: rgba(27,45,58,0.5); font-size: 11.5px; }
 
 /* ================= 6. FAMILY BENTO GALLERY (2+3 EXACT ФГ) ================= */
 #ds-holidays .ds-bento-top { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-bottom: 18px; }
@@ -662,7 +688,7 @@
   #ds-holidays .ds-animals-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); padding-bottom: 0; }
   #ds-holidays .ds-animal-card:nth-child(n) { transform: none; }
   #ds-holidays .ds-animal-card:nth-child(n):hover { transform: translateY(-4px); }
-  #ds-holidays .ds-reviews-track { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #ds-holidays .ds-review-card { flex: 0 0 calc((100% - 18px) / 2); }
 }
 @media (max-width: 820px) {
   #ds-holidays .ds-wrap { padding: 0 18px; }
@@ -675,7 +701,7 @@
   #ds-holidays .ds-brand-name { font-size: 14px; }
   #ds-holidays .ds-phone { font-size: 13.5px; margin-right: 46px; }
   #ds-holidays .ds-animals-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 12px; }
-  #ds-holidays .ds-reviews-track,
+  #ds-holidays .ds-review-card { flex: 0 0 84%; min-width: 260px; }
   #ds-holidays .ds-rules-grid,
   #ds-holidays .ds-contacts-grid,
   #ds-holidays .ds-footer-grid,
@@ -934,65 +960,118 @@
     </div>
   </section>
 
-  <!-- 5. REVIEWS -->
+  <!-- 5. REVIEWS (8 REAL VERIFIED REVIEWS FROM 2GIS & YANDEX MAPS) -->
   <section class="ds-sec ds-sec--light" id="ds-reviews" style="padding-top: 20px;">
     <div class="ds-wrap">
-      <div class="ds-head">
+      <div class="ds-head" style="margin-bottom: 24px;">
         <h2 class="ds-h2">Что говорят родители</h2>
-        <p class="ds-sub">Реальные впечатления семей из Набережных Челнов, Елабуги и Нижнекамска</p>
-        <div class="ds-rating-pill">
+        <p class="ds-sub">Реальные отзывы гостей фермы «Дыхание Севера» на 2ГИС и Яндекс Картах</p>
+        <a class="ds-rating-pill" href="https://2gis.ru/nabchelny/firm/70000001059126214/tab/reviews" target="_blank" rel="noopener">
           <span class="ds-stars">★★★★★</span>
-          <span>Высокий рейтинг на Яндекс Картах и 2ГИС</span>
-        </div>
+          <span>5,0 · 354 оценки и 151 отзыв на 2ГИС</span>
+        </a>
       </div>
 
-      <div class="ds-reviews-track">
+      <div class="ds-rev-headbar">
+        <button type="button" class="ds-rev-arrow" id="dsRevPrev" aria-label="Предыдущие отзывы">←</button>
+        <button type="button" class="ds-rev-arrow" id="dsRevNext" aria-label="Следующие отзывы">→</button>
+      </div>
+
+      <div class="ds-reviews-track" id="dsRevTrack">
         <article class="ds-review-card">
           <div>
             <div class="ds-rev-top">
-              <div class="ds-rev-ava">АГ</div>
-              <div><div class="ds-rev-name">Альбина Г.</div><div class="ds-rev-meta">Январь · с семьёй</div></div>
+              <div class="ds-rev-ava">АХ</div>
+              <div><div class="ds-rev-name">Аня Хмелева</div><div class="ds-rev-meta">10 февраля 2025</div></div>
             </div>
             <div class="ds-stars" style="margin:10px 0 6px;">★★★★★</div>
-            <p class="ds-rev-text">Были на каникулах с двумя детьми — в восторге все! Хаски невероятно добрые, оленей кормили прямо с рук. Очень порадовал тёплый чум с горячим чаем, никто не замёрз.</p>
+            <p class="ds-rev-text">Посетили с семьёй и друзьями этно-парк «Дыхание севера». Остались в восторге! Очень душевно, гостеприимно. Кормление ягелем оленей, обнимашки с собачками — лучшая возможность для детей и взрослых. Животные ухоженные, ласковые. Всё продумано до мелочей.</p>
           </div>
-          <div class="ds-rev-src">Яндекс Карты</div>
+          <div class="ds-rev-foot"><span class="ds-rev-badge-2gis">2ГИС</span><span class="ds-rev-verified">Отзыв подтверждён</span></div>
         </article>
 
         <article class="ds-review-card">
           <div>
             <div class="ds-rev-top">
-              <div class="ds-rev-ava">ДМ</div>
-              <div><div class="ds-rev-name">Дмитрий М.</div><div class="ds-rev-meta">Зима · из Челнов</div></div>
+              <div class="ds-rev-ava">СП</div>
+              <div><div class="ds-rev-name">Светлана Пикмурзина</div><div class="ds-rev-meta">11 января 2026</div></div>
             </div>
             <div class="ds-stars" style="margin:10px 0 6px;">★★★★★</div>
-            <p class="ds-rev-text">Доехали из Челнов за 15 минут, удобная парковка прямо у входа. Территория чистая, дорожки расчищены, животные ухоженные. Отличный вариант на выходные с детьми.</p>
+            <p class="ds-rev-text">Замечательное место, встречают очень дружелюбно, с первого момента становится интересно, поднимается настроение. Новогодняя программа интересна для детей и взрослых, животные милые. Можно попить ароматный чай с вкусным десертом, выпечкой. Очень понравилось!</p>
           </div>
-          <div class="ds-rev-src">2ГИС</div>
+          <div class="ds-rev-foot"><span class="ds-rev-badge-ym">Яндекс Карты</span><span class="ds-rev-verified">Новогодние каникулы</span></div>
         </article>
 
         <article class="ds-review-card">
           <div>
             <div class="ds-rev-top">
-              <div class="ds-rev-ava">ЕС</div>
-              <div><div class="ds-rev-name">Елена С.</div><div class="ds-rev-meta">Январь · ребёнок 5 лет</div></div>
+              <div class="ds-rev-ava">ВД</div>
+              <div><div class="ds-rev-name">Вадим Драгунов</div><div class="ds-rev-meta">12 января 2026</div></div>
             </div>
             <div class="ds-stars" style="margin:10px 0 6px;">★★★★★</div>
-            <p class="ds-rev-text">Экскурсовод интересно рассказывала про северных оленей и хаски, ребёнок слушал с открытым ртом. Сделали кучу классных зимних фото, вернёмся ещё!</p>
+            <p class="ds-rev-text">Атмосферное место, рекомендую для посещения! Позитивных эмоций получили огромное количество, записывайтесь заранее — желающих много.</p>
           </div>
-          <div class="ds-rev-src">Яндекс Карты</div>
+          <div class="ds-rev-foot"><span class="ds-rev-badge-2gis">2ГИС</span><span class="ds-rev-verified">Отзыв подтверждён</span></div>
         </article>
 
         <article class="ds-review-card">
           <div>
             <div class="ds-rev-top">
-              <div class="ds-rev-ava">РК</div>
-              <div><div class="ds-rev-name">Руслан К.</div><div class="ds-rev-meta">Зима · из Елабуги</div></div>
+              <div class="ds-rev-ava">ЕН</div>
+              <div><div class="ds-rev-name">Екатерина Н.</div><div class="ds-rev-meta">17 января 2025</div></div>
             </div>
             <div class="ds-stars" style="margin:10px 0 6px;">★★★★★</div>
-            <p class="ds-rev-text">Очень душевное место. Персонал приветливый, всё организовано спокойно и без толчеи. Дети до 6 лет бесплатно — приятно удивило, да ещё и чаем угостили.</p>
+            <p class="ds-rev-text">Очень крутое место. Попадаешь в сказку. Прекрасно всё! Добродушные и гостеприимные руководители этого парка. Чистые, ухоженные и самое главное — ручные животные. Дети и взрослые просто в восторге! Мы влюбились в эту ферму навсегда!</p>
           </div>
-          <div class="ds-rev-src">2ГИС</div>
+          <div class="ds-rev-foot"><span class="ds-rev-badge-ym">Яндекс Карты</span><span class="ds-rev-verified">Зимнее посещение</span></div>
+        </article>
+
+        <article class="ds-review-card">
+          <div>
+            <div class="ds-rev-top">
+              <div class="ds-rev-ava">G</div>
+              <div><div class="ds-rev-name">Gulnaz</div><div class="ds-rev-meta">2 февраля 2025</div></div>
+            </div>
+            <div class="ds-stars" style="margin:10px 0 6px;">★★★★★</div>
+            <p class="ds-rev-text">Полный восторг, и этим всё сказано. Поехали ради ребёнка, мы с мужем скептики — и у вас получилось нас удивить и покорить!! Животные очень ухоженные, в собаках ни грамма агрессии. Со стороны наблюдала, как животные идут к работникам ласкаться — это о многом говорит.</p>
+          </div>
+          <div class="ds-rev-foot"><span class="ds-rev-badge-2gis">2ГИС</span><span class="ds-rev-verified">Отзыв подтверждён</span></div>
+        </article>
+
+        <article class="ds-review-card">
+          <div>
+            <div class="ds-rev-top">
+              <div class="ds-rev-ava">АК</div>
+              <div><div class="ds-rev-name">Айсылу Король</div><div class="ds-rev-meta">10 января 2026</div></div>
+            </div>
+            <div class="ds-stars" style="margin:10px 0 6px;">★★★★★</div>
+            <p class="ds-rev-text">Были сегодня у вас и хочу сказать, что получила классные эмоции! Так красиво, так прекрасно! Животные просто чудо, настроение поднялось до небес. Спасибо вам большое!</p>
+          </div>
+          <div class="ds-rev-foot"><span class="ds-rev-badge-2gis">2ГИС</span><span class="ds-rev-verified">Отзыв подтверждён</span></div>
+        </article>
+
+        <article class="ds-review-card">
+          <div>
+            <div class="ds-rev-top">
+              <div class="ds-rev-ava">АН</div>
+              <div><div class="ds-rev-name">Анастасия</div><div class="ds-rev-meta">21 февраля 2026</div></div>
+            </div>
+            <div class="ds-stars" style="margin:10px 0 6px;">★★★★★</div>
+            <p class="ds-rev-text">Отличное место. Чисто, ухоженно. Животные все очень тактильные. Попали на зимнюю программу — было весело: нарядные костюмы, музыка, конкурсы. Покормили оленей, поиграли с собаками, прокатились на банане.</p>
+          </div>
+          <div class="ds-rev-foot"><span class="ds-rev-badge-2gis">2ГИС</span><span class="ds-rev-verified">Отзыв подтверждён</span></div>
+        </article>
+
+        <article class="ds-review-card">
+          <div>
+            <div class="ds-rev-top">
+              <div class="ds-rev-ava">АЮ</div>
+              <div><div class="ds-rev-name">Алсу Юмагулова</div><div class="ds-rev-meta">6 января 2023</div></div>
+            </div>
+            <div class="ds-stars" style="margin:10px 0 6px;">★★★★★</div>
+            <p class="ds-rev-text">Хочу поблагодарить Вас за организацию такого чудесного места. Безумно красивое место. Не то что дети — мы, взрослые, были в восторге. Животные настолько чистые, ухоженные, добрые и ласковые, что не часто встретишь.</p>
+          </div>
+          <div class="ds-rev-foot"><span class="ds-rev-badge-ym">Яндекс Карты</span><span class="ds-rev-verified">Новогодние каникулы</span></div>
         </article>
       </div>
     </div>
@@ -1521,6 +1600,15 @@
   var stepsTrack = root.querySelector('#dsStepsTrack');
   if(stepsTrack){
     stepsTrack.innerHTML += stepsTrack.innerHTML;
+  }
+
+  // Reviews carousel arrows
+  var revTrack = root.querySelector('#dsRevTrack');
+  var revPrev = root.querySelector('#dsRevPrev');
+  var revNext = root.querySelector('#dsRevNext');
+  if(revTrack && revPrev && revNext){
+    revPrev.addEventListener('click', function(){ revTrack.scrollBy({ left: -340, behavior: 'smooth' }); });
+    revNext.addEventListener('click', function(){ revTrack.scrollBy({ left: 340, behavior: 'smooth' }); });
   }
 
   var tabs = root.querySelectorAll('.ds-tab-btn');
