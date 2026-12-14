@@ -628,48 +628,97 @@
 #ds-holidays .ds-faq-a-inner { padding: 0 24px 20px; font-size: 14.5px; line-height: 1.58; color: var(--ink-soft); }
 
 /* ================= 9. CONTACTS, MAP, BANNER & FOOTER ================= */
-#ds-holidays .ds-contacts-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 24px; align-items: stretch; }
-#ds-holidays .ds-contact-cards { display: flex; flex-direction: column; gap: 14px; }
+#ds-holidays .ds-contacts-grid {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 24px;
+  align-items: stretch;
+}
+#ds-holidays .ds-contact-cards {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  height: 100%;
+}
 #ds-holidays .ds-contact-card {
-  background: #fff; color: var(--ink); border-radius: 16px; padding: 20px 22px;
-  display: flex; align-items: flex-start; gap: 15px;
-  box-shadow: 0 12px 28px rgba(10, 24, 36, 0.2);
+  flex: 1;
+  background: #fff;
+  color: var(--ink);
+  border-radius: 18px;
+  padding: 22px 24px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
 }
 #ds-holidays .ds-contact-ico {
-  width: 44px; height: 44px; border-radius: 12px;
-  display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
 }
-#ds-holidays .ds-contact-ico--pin { background: #E3F4EA; }
-#ds-holidays .ds-contact-ico--tel { background: #FCE8EC; }
-#ds-holidays .ds-contact-ico--time { background: #FFF3D6; }
-#ds-holidays .ds-contact-lbl { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: rgba(27,45,58,0.52); margin-bottom: 3px; }
-#ds-holidays .ds-contact-val { font-size: 16.5px; font-weight: 700; color: var(--slate-dark); line-height: 1.3; }
-#ds-holidays .ds-contact-sub { font-size: 13.5px; color: var(--ink-soft); margin-top: 4px; }
+#ds-holidays .ds-contact-ico svg { width: 22px; height: 22px; }
+#ds-holidays .ds-contact-ico--pin { background: #E3F4EA; color: #1E7A48; }
+#ds-holidays .ds-contact-ico--tel { background: #FCE8EC; color: #C93A56; }
+#ds-holidays .ds-contact-ico--time { background: #FFF2D6; color: #C27B12; }
+#ds-holidays .ds-contact-lbl { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: rgba(27,45,58,0.48); margin-bottom: 4px; }
+#ds-holidays .ds-contact-val { font-size: 17.5px; font-weight: 700; color: var(--slate-dark); line-height: 1.25; }
+#ds-holidays .ds-contact-sub { font-size: 13.5px; color: var(--ink-soft); margin-top: 4px; line-height: 1.4; }
 
 #ds-holidays .ds-map-box {
-  background: var(--frost); border-radius: 18px; overflow: hidden;
-  box-shadow: 0 16px 36px rgba(10, 24, 36, 0.24);
-  display: flex; flex-direction: column; min-height: 360px;
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 390px;
 }
-#ds-holidays .ds-map-box iframe { width: 100%; flex: 1; min-height: 300px; border: 0; }
+#ds-holidays .ds-map-box iframe { width: 100%; flex: 1; min-height: 324px; border: 0; display: block; }
 #ds-holidays .ds-map-bar {
-  padding: 14px 20px; background: #fff;
-  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  padding: 14px 20px;
+  background: #fff;
+  border-top: 1px solid #E7EEF3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
 }
 #ds-holidays .ds-map-coords { font-size: 13px; color: var(--ink-soft); font-weight: 600; }
+#ds-holidays .ds-map-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 #ds-holidays .ds-map-link {
-  padding: 9px 18px; border-radius: 50px; background: #1B9E3E; color: #fff; font-size: 13px; font-weight: 700;
+  padding: 9px 16px; border-radius: 50px; background: #1B9E3E; color: #fff; font-size: 13px; font-weight: 700;
+  transition: filter 0.18s;
 }
+#ds-holidays .ds-map-link--ya { background: #EDF2F5; color: var(--slate-dark); }
+#ds-holidays .ds-map-link:hover { filter: brightness(0.95); }
 
 #ds-holidays .ds-socials {
-  margin-top: 30px; display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap;
+  margin-top: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
 }
-#ds-holidays .ds-socials-lbl { font-size: 14px; color: rgba(237, 242, 245, 0.84); margin-right: 4px; }
+#ds-holidays .ds-socials-lbl { font-size: 14.5px; font-weight: 500; color: rgba(237, 242, 245, 0.84); margin-right: 6px; }
 #ds-holidays .ds-soc-btn {
-  padding: 10px 18px; border-radius: 14px; background: #fff; color: var(--slate-dark);
-  font-size: 13.5px; font-weight: 700; transition: transform 0.18s, background 0.18s;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #fff;
+  font-size: 13.5px;
+  font-weight: 600;
+  transition: transform 0.18s, background 0.18s, color 0.18s, border-color 0.18s;
 }
-#ds-holidays .ds-soc-btn:hover { transform: translateY(-2px); background: var(--gold); }
+#ds-holidays .ds-soc-btn:hover { transform: translateY(-2px); background: #fff; color: var(--slate-dark); border-color: #fff; }
 
 /* Pre-Footer CTA Banner */
 #ds-holidays .ds-banner {
@@ -1334,7 +1383,9 @@
       <div class="ds-contacts-grid">
         <div class="ds-contact-cards">
           <div class="ds-contact-card">
-            <div class="ds-contact-ico ds-contact-ico--pin">📍</div>
+            <div class="ds-contact-ico ds-contact-ico--pin">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
             <div>
               <div class="ds-contact-lbl">Адрес</div>
               <div class="ds-contact-val">с. Мальцево, ул. Есенина, 11</div>
@@ -1343,7 +1394,9 @@
           </div>
 
           <div class="ds-contact-card">
-            <div class="ds-contact-ico ds-contact-ico--tel">📞</div>
+            <div class="ds-contact-ico ds-contact-ico--tel">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
             <div>
               <div class="ds-contact-lbl">Телефон и запись</div>
               <div class="ds-contact-val"><a href="tel:+79274801414">+7 (927) 480-14-14</a></div>
@@ -1352,7 +1405,9 @@
           </div>
 
           <div class="ds-contact-card">
-            <div class="ds-contact-ico ds-contact-ico--time">🕒</div>
+            <div class="ds-contact-ico ds-contact-ico--time">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
             <div>
               <div class="ds-contact-lbl">Режим работы</div>
               <div class="ds-contact-val">2–10 января · 10:00–18:00</div>
@@ -1362,10 +1417,13 @@
         </div>
 
         <div class="ds-map-box">
-          <iframe src="https://yandex.ru/map-widget/v1/?ll=52.181921%2C55.744236&z=14&pt=52.181921,55.744236,pm2blm" title="Карта проезда — Дыхание Севера"></iframe>
+          <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=52.162%2C55.734%2C52.202%2C55.754&amp;layer=mapnik&amp;marker=55.744236%2C52.181921" title="Карта проезда — Дыхание Севера"></iframe>
           <div class="ds-map-bar">
-            <span class="ds-map-coords">Координаты: 55.744236, 52.181921</span>
-            <a class="ds-map-link" href="https://2gis.ru/nabchelny/directions/points/%7C52.181921%2C55.744236%3B70000001059126214?m=52.181921%2C55.744236%2F16" target="_blank" rel="noopener">Доехать с 2ГИС →</a>
+            <span class="ds-map-coords">55.744236, 52.181921 · с. Мальцево</span>
+            <div class="ds-map-actions">
+              <a class="ds-map-link ds-map-link--ya" href="https://yandex.ru/maps/?rtext=~55.744236,52.181921&rtt=auto" target="_blank" rel="noopener">Яндекс Карты</a>
+              <a class="ds-map-link" href="https://2gis.ru/nabchelny/directions/points/%7C52.181921%2C55.744236%3B70000001059126214?m=52.181921%2C55.744236%2F16" target="_blank" rel="noopener">Доехать с 2ГИС →</a>
+            </div>
           </div>
         </div>
       </div>
