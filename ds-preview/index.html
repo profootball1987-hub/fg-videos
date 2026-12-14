@@ -529,29 +529,42 @@
 #ds-holidays .ds-reviews-track::-webkit-scrollbar { display: none; }
 #ds-holidays .ds-review-card {
   flex: 0 0 calc((100% - 54px) / 4);
-  min-width: 280px;
+  min-width: 265px;
   scroll-snap-align: start;
-  background: #fff; border-radius: 18px; padding: 22px;
-  border: 1px solid rgba(29, 55, 73, 0.07);
-  display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
+  background: #fff;
+  border-radius: 18px;
+  padding: 10px;
+  border: 1px solid rgba(29, 55, 73, 0.08);
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  transition: transform 0.2s ease;
 }
-#ds-holidays .ds-rev-top { display: flex; align-items: center; gap: 11px; }
-#ds-holidays .ds-rev-ava {
-  width: 40px; height: 40px; border-radius: 50%;
-  background: var(--slate-dark); color: var(--gold);
-  font-size: 13.5px; font-weight: 700;
-  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+#ds-holidays .ds-review-card:hover { transform: translateY(-4px); }
+#ds-holidays .ds-review-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  display: block;
 }
-#ds-holidays .ds-rev-name { font-weight: 700; font-size: 15px; color: var(--slate-dark); }
-#ds-holidays .ds-rev-meta { font-size: 12px; color: rgba(27,45,58,0.55); }
-#ds-holidays .ds-rev-text { font-size: 14px; line-height: 1.54; color: var(--ink-soft); }
-#ds-holidays .ds-rev-foot {
-  display: flex; align-items: center; justify-content: space-between;
-  font-size: 12px; font-weight: 700; padding-top: 10px; border-top: 1px solid var(--frost);
+#ds-holidays .ds-rev-zoom {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgba(29, 55, 73, 0.78);
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
 }
-#ds-holidays .ds-rev-badge-2gis { color: #1B9E3E; }
-#ds-holidays .ds-rev-badge-ym { color: #D93025; }
-#ds-holidays .ds-rev-verified { font-weight: 500; color: rgba(27,45,58,0.5); font-size: 11.5px; }
 
 /* ================= 6. FAMILY BENTO GALLERY (2+3 EXACT ФГ) ================= */
 #ds-holidays .ds-bento-top { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-bottom: 18px; }
@@ -1105,100 +1118,37 @@
       </div>
 
       <div class="ds-reviews-track" id="dsRevTrack">
-        <article class="ds-review-card">
-          <div>
-            <div class="ds-rev-top">
-              <div class="ds-rev-ava">АХ</div>
-              <div><div class="ds-rev-name">Аня Хмелева</div><div class="ds-rev-meta">10 февраля 2025</div></div>
-            </div>
-            <div class="ds-stars" style="margin:10px 0 6px;">★★★★★</div>
-            <p class="ds-rev-text">Посетили с семьёй и друзьями этно-парк «Дыхание севера». Остались в восторге! Очень душевно, гостеприимно. Кормление ягелем оленей, обнимашки с собачками — лучшая возможность для детей и взрослых. Животные ухоженные, ласковые. Всё продумано до мелочей.</p>
-          </div>
-          <div class="ds-rev-foot"><span class="ds-rev-badge-2gis">2ГИС</span><span class="ds-rev-verified">Отзыв подтверждён</span></div>
+        <article class="ds-review-card" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/rev_01.jpg" data-cap="Вадим Драгунов · 2ГИС (12 января 2026)">
+          <img src="https://profootball1987-hub.github.io/fg-videos/ds-img/rev_01.jpg" alt="Отзыв Вадима Драгунова на 2ГИС" loading="lazy">
+          <span class="ds-rev-zoom" aria-hidden="true">+</span>
         </article>
-
-        <article class="ds-review-card">
-          <div>
-            <div class="ds-rev-top">
-              <div class="ds-rev-ava">СП</div>
-              <div><div class="ds-rev-name">Светлана Пикмурзина</div><div class="ds-rev-meta">11 января 2026</div></div>
-            </div>
-            <div class="ds-stars" style="margin:10px 0 6px;">★★★★★</div>
-            <p class="ds-rev-text">Замечательное место, встречают очень дружелюбно, с первого момента становится интересно, поднимается настроение. Новогодняя программа интересна для детей и взрослых, животные милые. Можно попить ароматный чай с вкусным десертом, выпечкой. Очень понравилось!</p>
-          </div>
-          <div class="ds-rev-foot"><span class="ds-rev-badge-ym">Яндекс Карты</span><span class="ds-rev-verified">Новогодние каникулы</span></div>
+        <article class="ds-review-card" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/rev_02.jpg" data-cap="Альбина Ахметшина · 2ГИС (8 февраля 2026)">
+          <img src="https://profootball1987-hub.github.io/fg-videos/ds-img/rev_02.jpg" alt="Отзыв Альбины Ахметшиной на 2ГИС" loading="lazy">
+          <span class="ds-rev-zoom" aria-hidden="true">+</span>
         </article>
-
-        <article class="ds-review-card">
-          <div>
-            <div class="ds-rev-top">
-              <div class="ds-rev-ava">ВД</div>
-              <div><div class="ds-rev-name">Вадим Драгунов</div><div class="ds-rev-meta">12 января 2026</div></div>
-            </div>
-            <div class="ds-stars" style="margin:10px 0 6px;">★★★★★</div>
-            <p class="ds-rev-text">Атмосферное место, рекомендую для посещения! Позитивных эмоций получили огромное количество, записывайтесь заранее — желающих много.</p>
-          </div>
-          <div class="ds-rev-foot"><span class="ds-rev-badge-2gis">2ГИС</span><span class="ds-rev-verified">Отзыв подтверждён</span></div>
+        <article class="ds-review-card" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/rev_03.jpg" data-cap="Анатолий Степанов · 2ГИС (17 октября 2026)">
+          <img src="https://profootball1987-hub.github.io/fg-videos/ds-img/rev_03.jpg" alt="Отзыв Анатолия Степанова на 2ГИС" loading="lazy">
+          <span class="ds-rev-zoom" aria-hidden="true">+</span>
         </article>
-
-        <article class="ds-review-card">
-          <div>
-            <div class="ds-rev-top">
-              <div class="ds-rev-ava">ЕН</div>
-              <div><div class="ds-rev-name">Екатерина Н.</div><div class="ds-rev-meta">17 января 2025</div></div>
-            </div>
-            <div class="ds-stars" style="margin:10px 0 6px;">★★★★★</div>
-            <p class="ds-rev-text">Очень крутое место. Попадаешь в сказку. Прекрасно всё! Добродушные и гостеприимные руководители этого парка. Чистые, ухоженные и самое главное — ручные животные. Дети и взрослые просто в восторге! Мы влюбились в эту ферму навсегда!</p>
-          </div>
-          <div class="ds-rev-foot"><span class="ds-rev-badge-ym">Яндекс Карты</span><span class="ds-rev-verified">Зимнее посещение</span></div>
+        <article class="ds-review-card" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/rev_04.jpg" data-cap="Регина Закирова · 2ГИС (3 ноября 2026)">
+          <img src="https://profootball1987-hub.github.io/fg-videos/ds-img/rev_04.jpg" alt="Отзыв Регины Закировой на 2ГИС" loading="lazy">
+          <span class="ds-rev-zoom" aria-hidden="true">+</span>
         </article>
-
-        <article class="ds-review-card">
-          <div>
-            <div class="ds-rev-top">
-              <div class="ds-rev-ava">G</div>
-              <div><div class="ds-rev-name">Gulnaz</div><div class="ds-rev-meta">2 февраля 2025</div></div>
-            </div>
-            <div class="ds-stars" style="margin:10px 0 6px;">★★★★★</div>
-            <p class="ds-rev-text">Полный восторг, и этим всё сказано. Поехали ради ребёнка, мы с мужем скептики — и у вас получилось нас удивить и покорить!! Животные очень ухоженные, в собаках ни грамма агрессии. Со стороны наблюдала, как животные идут к работникам ласкаться — это о многом говорит.</p>
-          </div>
-          <div class="ds-rev-foot"><span class="ds-rev-badge-2gis">2ГИС</span><span class="ds-rev-verified">Отзыв подтверждён</span></div>
+        <article class="ds-review-card" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/rev_05.jpg" data-cap="Екатерина Оленичева · 2ГИС (17 мая 2026)">
+          <img src="https://profootball1987-hub.github.io/fg-videos/ds-img/rev_05.jpg" alt="Отзыв Екатерины Оленичевой на 2ГИС" loading="lazy">
+          <span class="ds-rev-zoom" aria-hidden="true">+</span>
         </article>
-
-        <article class="ds-review-card">
-          <div>
-            <div class="ds-rev-top">
-              <div class="ds-rev-ava">АК</div>
-              <div><div class="ds-rev-name">Айсылу Король</div><div class="ds-rev-meta">10 января 2026</div></div>
-            </div>
-            <div class="ds-stars" style="margin:10px 0 6px;">★★★★★</div>
-            <p class="ds-rev-text">Были сегодня у вас и хочу сказать, что получила классные эмоции! Так красиво, так прекрасно! Животные просто чудо, настроение поднялось до небес. Спасибо вам большое!</p>
-          </div>
-          <div class="ds-rev-foot"><span class="ds-rev-badge-2gis">2ГИС</span><span class="ds-rev-verified">Отзыв подтверждён</span></div>
+        <article class="ds-review-card" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/rev_06.jpg" data-cap="Анастасия · 2ГИС (21 февраля 2026)">
+          <img src="https://profootball1987-hub.github.io/fg-videos/ds-img/rev_06.jpg" alt="Отзыв Анастасии на 2ГИС" loading="lazy">
+          <span class="ds-rev-zoom" aria-hidden="true">+</span>
         </article>
-
-        <article class="ds-review-card">
-          <div>
-            <div class="ds-rev-top">
-              <div class="ds-rev-ava">АН</div>
-              <div><div class="ds-rev-name">Анастасия</div><div class="ds-rev-meta">21 февраля 2026</div></div>
-            </div>
-            <div class="ds-stars" style="margin:10px 0 6px;">★★★★★</div>
-            <p class="ds-rev-text">Отличное место. Чисто, ухоженно. Животные все очень тактильные. Попали на зимнюю программу — было весело: нарядные костюмы, музыка, конкурсы. Покормили оленей, поиграли с собаками, прокатились на банане.</p>
-          </div>
-          <div class="ds-rev-foot"><span class="ds-rev-badge-2gis">2ГИС</span><span class="ds-rev-verified">Отзыв подтверждён</span></div>
+        <article class="ds-review-card" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/rev_07.jpg" data-cap="Айсылу Король · 2ГИС (10 января 2026)">
+          <img src="https://profootball1987-hub.github.io/fg-videos/ds-img/rev_07.jpg" alt="Отзыв Айсылу Король на 2ГИС" loading="lazy">
+          <span class="ds-rev-zoom" aria-hidden="true">+</span>
         </article>
-
-        <article class="ds-review-card">
-          <div>
-            <div class="ds-rev-top">
-              <div class="ds-rev-ava">АЮ</div>
-              <div><div class="ds-rev-name">Алсу Юмагулова</div><div class="ds-rev-meta">6 января 2023</div></div>
-            </div>
-            <div class="ds-stars" style="margin:10px 0 6px;">★★★★★</div>
-            <p class="ds-rev-text">Хочу поблагодарить Вас за организацию такого чудесного места. Безумно красивое место. Не то что дети — мы, взрослые, были в восторге. Животные настолько чистые, ухоженные, добрые и ласковые, что не часто встретишь.</p>
-          </div>
-          <div class="ds-rev-foot"><span class="ds-rev-badge-ym">Яндекс Карты</span><span class="ds-rev-verified">Новогодние каникулы</span></div>
+        <article class="ds-review-card" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/rev_08.jpg" data-cap="Ира Г · 2ГИС (15 сентября 2026)">
+          <img src="https://profootball1987-hub.github.io/fg-videos/ds-img/rev_08.jpg" alt="Отзыв Иры Г на 2ГИС" loading="lazy">
+          <span class="ds-rev-zoom" aria-hidden="true">+</span>
         </article>
       </div>
     </div>
