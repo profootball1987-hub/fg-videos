@@ -745,17 +745,6 @@
   font-size: 12.5px; color: rgba(237, 242, 245, 0.54); text-align: center;
 }
 
-/* Floating MAX Button */
-#ds-holidays .ds-float-max {
-  position: fixed; right: 22px; bottom: 22px; z-index: 90;
-  display: inline-flex; align-items: center; gap: 9px;
-  padding: 14px 22px; border-radius: 50px;
-  background: linear-gradient(110deg, #471aff 0%, #6e1aff 52%, #9500ff 100%);
-  color: #fff; font-size: 14px; font-weight: 700;
-  box-shadow: 0 12px 30px rgba(71, 26, 255, 0.42);
-}
-#ds-holidays .ds-float-max:hover { transform: translateY(-2px); }
-
 /* Modals */
 #ds-holidays .ds-modal-backdrop {
   position: fixed; inset: 0; z-index: 120;
@@ -829,8 +818,6 @@
   #ds-holidays .ds-bento-bot { grid-template-columns: 1fr; }
   #ds-holidays .ds-price-bar { flex-direction: column; align-items: flex-start; gap: 12px; padding: 18px 20px; }
   #ds-holidays .ds-banner { flex-direction: column; text-align: center; padding: 30px 22px; }
-  #ds-holidays .ds-float-max { right: 14px; bottom: 14px; padding: 12px 18px; font-size: 13px; }
-  #ds-holidays .ds-footer { padding-bottom: 84px; }
 }
 </style>
 
@@ -1137,8 +1124,8 @@
           <div><div class="ds-price-label">Многодетные семьи</div><div class="ds-price-hint">Специальные условия на семейное посещение — уточните при записи</div></div>
           <div class="ds-price-pill">скидка</div>
         </div>
-        <div class="ds-price-bar ds-price-bar--sub">
-          <div><div class="ds-price-label">Организованные социальные группы</div><div class="ds-price-hint">По предварительному согласованию в MAX или по телефону</div></div>
+          <div class="ds-price-bar ds-price-bar--sub">
+          <div><div class="ds-price-label">Организованные социальные группы</div><div class="ds-price-hint">По предварительному согласованию по телефону или в Telegram</div></div>
           <div class="ds-price-pill">по заявке</div>
         </div>
       </div>
@@ -1339,7 +1326,7 @@
       <div class="ds-faq-list">
         <div class="ds-faq-item is-open">
           <button type="button" class="ds-faq-q"><span>Нужно ли записываться заранее или можно приехать без записи?</span><span class="ds-faq-plus">+</span></button>
-          <div class="ds-faq-a" style="max-height:220px;"><div class="ds-faq-a-inner">На новогодние каникулы 2–10 января лучше забронировать удобный час заранее через MAX или по телефону — так мы гарантируем место в экскурсии и отсутствие очередей.</div></div>
+          <div class="ds-faq-a" style="max-height:220px;"><div class="ds-faq-a-inner">На новогодние каникулы 2–10 января лучше забронировать удобный час заранее по телефону или в Telegram — так мы гарантируем место в экскурсии и отсутствие очередей.</div></div>
         </div>
         <div class="ds-faq-item">
           <button type="button" class="ds-faq-q"><span>Нужно ли собирать группу или можно приехать вдвоём / семьёй?</span><span class="ds-faq-plus">+</span></button>
@@ -1400,7 +1387,7 @@
             <div>
               <div class="ds-contact-lbl">Телефон и запись</div>
               <div class="ds-contact-val"><a href="tel:+79274801414">+7 (927) 480-14-14</a></div>
-              <div class="ds-contact-sub">Отвечаем ежедневно, быстро записываем в мессенджере MAX</div>
+              <div class="ds-contact-sub">Отвечаем ежедневно, быстро записываем по телефону и в Telegram</div>
             </div>
           </div>
 
@@ -1430,7 +1417,6 @@
 
       <div class="ds-socials">
         <span class="ds-socials-lbl">Мы в социальных сетях:</span>
-        <a class="ds-soc-btn" href="https://max.ru/u/f9LHodD0cOLy9VGN4QeD5YTM-zEc-Z68cEBIY90TS70JG54e17STF7MqOcs" target="_blank" rel="noopener">MAX</a>
         <a class="ds-soc-btn" href="https://vk.com/husky_oleny" target="_blank" rel="noopener">ВКонтакте</a>
         <a class="ds-soc-btn" href="https://t.me/huskyoleny" target="_blank" rel="noopener">Telegram</a>
         <a class="ds-soc-btn" href="https://www.instagram.com/husky_oleny" target="_blank" rel="noopener">Instagram*</a>
@@ -1481,17 +1467,12 @@
     </div>
   </footer>
 
-  <!-- FLOATING MAX BUTTON -->
-  <a class="ds-float-max" href="https://max.ru/u/f9LHodD0cOLy9VGN4QeD5YTM-zEc-Z68cEBIY90TS70JG54e17STF7MqOcs" target="_blank" rel="noopener">
-    <span>💬 Записаться в MAX</span>
-  </a>
-
   <!-- BOOKING MODAL -->
   <div class="ds-modal-backdrop" id="dsBookingModal" role="dialog" aria-modal="true" aria-labelledby="dsBookTitle">
     <div class="ds-modal">
       <button type="button" class="ds-modal-close" id="dsBookClose" aria-label="Закрыть">×</button>
       <h3 id="dsBookTitle">Запись на каникулы 2–10 января</h3>
-      <p>Выберите удобную дату и час — откроется чат в MAX для быстрой записи без предоплаты.</p>
+      <p>Выберите удобную дату и час и свяжитесь с нами для быстрой брони без предоплаты.</p>
       <div class="ds-field">
         <label for="dsDate">Дата посещения</label>
         <select id="dsDate">
@@ -1511,9 +1492,9 @@
         <label for="dsGuests">Сколько гостей</label>
         <input id="dsGuests" type="text" placeholder="Например: 2 взрослых и ребёнок 5 лет">
       </div>
-      <a href="https://max.ru/u/f9LHodD0cOLy9VGN4QeD5YTM-zEc-Z68cEBIY90TS70JG54e17STF7MqOcs" target="_blank" rel="noopener" class="ds-btn" style="width:100%;">Перейти в MAX для записи</a>
-      <div style="text-align:center;margin-top:12px;font-size:13px;color:rgba(27,45,58,0.65);">
-        Или позвоните: <a href="tel:+79274801414" style="font-weight:700;color:#1D3749;">+7 (927) 480-14-14</a>
+      <a href="tel:+79274801414" class="ds-btn" style="width:100%;">Позвонить: +7 (927) 480-14-14</a>
+      <div style="text-align:center;margin-top:12px;font-size:13px;color:rgba(27,45,58,0.68);">
+        Или напишите в <a href="https://t.me/huskyoleny" target="_blank" rel="noopener" style="font-weight:700;color:#1D3749;text-decoration:underline;">Telegram</a> / <a href="https://vk.com/husky_oleny" target="_blank" rel="noopener" style="font-weight:700;color:#1D3749;text-decoration:underline;">ВКонтакте</a>
       </div>
     </div>
   </div>
