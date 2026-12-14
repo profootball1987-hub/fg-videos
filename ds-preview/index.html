@@ -174,36 +174,65 @@
   padding-bottom: 24px;
 }
 
-/* Warm Curved String-Light Garland (just like ФГ designer) */
+/* Warm Curved String-Light Garland + Right Pull-Cord Switch (exact ФГ style) */
 #ds-holidays .ds-garland {
   position: absolute;
   top: 0; left: 0; right: 0;
-  height: 62px;
-  display: flex;
-  justify-content: space-around;
-  align-items: flex-start;
+  height: 76px;
   pointer-events: none;
-  z-index: 4;
-  background-repeat: repeat-x;
-  background-size: 480px 44px;
-  background-position: top center;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 44'%3E%3Cpath d='M0 4 Q120 38 240 12 Q360 38 480 4' fill='none' stroke='%232D4A38' stroke-width='2.2' stroke-opacity='0.85'/%3E%3C/svg%3E");
+  z-index: 8;
+  overflow: visible;
 }
-#ds-holidays .ds-bulb {
-  width: 10px;
-  height: 15px;
-  border-radius: 50% 50% 50% 50% / 35% 35% 65% 65%;
-  margin-top: 14px;
-  background: #FFF0B8;
-  box-shadow: 0 0 18px 5px rgba(255, 224, 138, 0.82);
-  animation: dsGlow 2.4s ease-in-out infinite alternate;
+#ds-holidays .ds-garland svg {
+  width: 100%;
+  height: 76px;
+  display: block;
 }
-#ds-holidays .ds-bulb:nth-child(4n+1) { margin-top: 10px; }
-#ds-holidays .ds-bulb:nth-child(4n+2) { margin-top: 22px; background: #FFD685; animation-delay: 0.7s; }
-#ds-holidays .ds-bulb:nth-child(4n+3) { margin-top: 26px; animation-delay: 1.3s; }
-#ds-holidays .ds-bulb:nth-child(4n) { margin-top: 16px; background: #FFE7A6; animation-delay: 0.4s; }
-#ds-holidays .ds-garland.is-off .ds-bulb { opacity: 0.2; box-shadow: none; animation: none; }
-@keyframes dsGlow { 0% { opacity: 0.62; transform: scale(0.95); } 100% { opacity: 1; transform: scale(1.08); } }
+#ds-holidays .ds-garland .ds-b-glow {
+  transition: opacity 0.35s ease;
+  animation: dsBulbPulse 2.8s ease-in-out infinite alternate;
+}
+#ds-holidays .ds-garland .ds-b-glow:nth-of-type(even) { animation-delay: 1.1s; }
+#ds-holidays .ds-garland.is-off .ds-b-glow { opacity: 0 !important; animation: none; }
+#ds-holidays .ds-garland.is-off .ds-b-glass { fill: rgba(215, 225, 232, 0.38); }
+@keyframes dsBulbPulse { 0% { opacity: 0.65; } 100% { opacity: 1; } }
+
+/* Interactive Beaded Pull-Cord Switch (top right, like ФГ) */
+#ds-holidays .ds-cord-btn {
+  position: absolute;
+  top: 6px;
+  right: 34px;
+  z-index: 12;
+  background: none;
+  border: none;
+  padding: 0 8px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+#ds-holidays .ds-cord-btn:active,
+#ds-holidays .ds-cord-btn.is-pulled { transform: translateY(12px); }
+#ds-holidays .ds-cord-box {
+  width: 12px; height: 18px; border-radius: 4px;
+  background: #1C2E24; border: 1.5px solid #3C5C47;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+}
+#ds-holidays .ds-cord-chain {
+  width: 3px; height: 112px;
+  background-image: radial-gradient(circle, rgba(245,248,252,0.92) 1.3px, transparent 1.5px);
+  background-size: 3px 6px;
+  background-repeat: repeat-y;
+}
+#ds-holidays .ds-cord-knob {
+  width: 13px; height: 18px;
+  border-radius: 50% 50% 50% 50% / 38% 38% 62% 62%;
+  background: linear-gradient(145deg, #F5CF8E 0%, #C68A45 65%, #8F5B23 100%);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.42);
+  margin-top: -1px;
+}
 
 /* Subtle Snowfall */
 #ds-holidays .ds-snow {
@@ -223,7 +252,7 @@
 }
 
 /* Navbar (exact ФГ pill navbar) */
-#ds-holidays .ds-nav { position: relative; z-index: 6; padding-top: 28px; }
+#ds-holidays .ds-nav { position: relative; z-index: 6; padding-top: 44px; }
 #ds-holidays .ds-nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 #ds-holidays .ds-brand { display: flex; align-items: center; gap: 12px; }
 #ds-holidays .ds-brand img {
@@ -245,16 +274,8 @@
 #ds-holidays .ds-pill-menu a { color: rgba(255,255,255,0.92); transition: color 0.18s; }
 #ds-holidays .ds-pill-menu a:hover { color: var(--gold); }
 #ds-holidays .ds-nav-right { display: flex; align-items: center; gap: 12px; }
-#ds-holidays .ds-phone { font-size: 15.5px; font-weight: 700; color: #fff; white-space: nowrap; }
+#ds-holidays .ds-phone { font-size: 15.5px; font-weight: 700; color: #fff; white-space: nowrap; margin-right: 32px; }
 #ds-holidays .ds-phone:hover { color: var(--gold); }
-#ds-holidays .ds-garland-btn {
-  width: 34px; height: 34px; border-radius: 50%;
-  border: 1px solid rgba(255, 227, 155, 0.45);
-  background: rgba(20, 40, 54, 0.65);
-  color: var(--gold);
-  font-size: 14px;
-  display: inline-flex; align-items: center; justify-content: center;
-}
 
 /* Hero Center Stack (exact ФГ airiness & typography) */
 #ds-holidays .ds-hero-body {
@@ -679,14 +700,26 @@
 </style>
 
 <div id="ds-holidays">
-  <!-- 1. HERO (REAL EVENING CHUM + WARM GARLAND LIKE ФГ) -->
+  <!-- 1. HERO (REAL WINTER CROWD + EXACT ФГ CURVED GARLAND & PULL-CORD) -->
   <section class="ds-hero">
     <div class="ds-garland" id="dsGarland" aria-hidden="true">
-      <span class="ds-bulb"></span><span class="ds-bulb"></span><span class="ds-bulb"></span><span class="ds-bulb"></span>
-      <span class="ds-bulb"></span><span class="ds-bulb"></span><span class="ds-bulb"></span><span class="ds-bulb"></span>
-      <span class="ds-bulb"></span><span class="ds-bulb"></span><span class="ds-bulb"></span><span class="ds-bulb"></span>
-      <span class="ds-bulb"></span><span class="ds-bulb"></span><span class="ds-bulb"></span><span class="ds-bulb"></span>
+      <svg viewBox="0 0 1440 76" preserveAspectRatio="none" id="dsGarlandSvg">
+        <defs>
+          <radialGradient id="dsBulbAura" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#FFFCE6" stop-opacity="0.95"/>
+            <stop offset="40%" stop-color="#FFE08A" stop-opacity="0.58"/>
+            <stop offset="100%" stop-color="#FFCA58" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <path id="dsWirePath" d="M -10 8 Q 240 48 480 14 Q 720 48 960 14 Q 1200 48 1450 8" fill="none" stroke="#344F38" stroke-width="2.6"/>
+        <g id="dsBulbsLayer"></g>
+      </svg>
     </div>
+    <button type="button" class="ds-cord-btn" id="dsGarlandBtn" aria-label="Потянуть за шнурок гирлянды" title="Вкл / выкл гирлянду">
+      <span class="ds-cord-box"></span>
+      <span class="ds-cord-chain"></span>
+      <span class="ds-cord-knob"></span>
+    </button>
     <div class="ds-snow" id="dsSnow" aria-hidden="true"></div>
 
     <header class="ds-nav">
@@ -709,7 +742,6 @@
 
         <div class="ds-nav-right">
           <a href="tel:+79274801414" class="ds-phone">+7 (927) 480-14-14</a>
-          <button type="button" class="ds-garland-btn" id="dsGarlandBtn" aria-label="Вкл/выкл гирлянду">✨</button>
         </div>
       </div>
     </header>
@@ -1272,10 +1304,41 @@
     }
   }
 
+  // Render warm bulbs directly along the curved SVG wire (like ФГ)
+  var wire = root.querySelector('#dsWirePath');
+  var bulbsLayer = root.querySelector('#dsBulbsLayer');
+  if(wire && bulbsLayer && wire.getTotalLength){
+    var ns = 'http://www.w3.org/2000/svg';
+    var len = wire.getTotalLength();
+    var count = 24;
+    for(var b=1; b<count; b++){
+      var pt = wire.getPointAtLength((len / count) * b);
+      var g = document.createElementNS(ns, 'g');
+      g.setAttribute('transform', 'translate(' + pt.x.toFixed(1) + ',' + pt.y.toFixed(1) + ')');
+      var aura = document.createElementNS(ns, 'circle');
+      aura.setAttribute('class', 'ds-b-glow');
+      aura.setAttribute('cx', '0'); aura.setAttribute('cy', '14'); aura.setAttribute('r', '22');
+      aura.setAttribute('fill', 'url(#dsBulbAura)');
+      var sock = document.createElementNS(ns, 'rect');
+      sock.setAttribute('x', '-3'); sock.setAttribute('y', '-1'); sock.setAttribute('width', '6'); sock.setAttribute('height', '6'); sock.setAttribute('rx', '1.5');
+      sock.setAttribute('fill', '#2B3E2E');
+      var glass = document.createElementNS(ns, 'ellipse');
+      glass.setAttribute('class', 'ds-b-glass');
+      glass.setAttribute('cx', '0'); glass.setAttribute('cy', '12'); glass.setAttribute('rx', '5.2'); glass.setAttribute('ry', '7.8');
+      glass.setAttribute('fill', b % 2 ? '#FFF9DA' : '#FFE8A3');
+      g.appendChild(aura); g.appendChild(sock); g.appendChild(glass);
+      bulbsLayer.appendChild(g);
+    }
+  }
+
   var garland = root.querySelector('#dsGarland');
   var gBtn = root.querySelector('#dsGarlandBtn');
   if(garland && gBtn){
-    gBtn.addEventListener('click', function(){ garland.classList.toggle('is-off'); });
+    gBtn.addEventListener('click', function(){
+      garland.classList.toggle('is-off');
+      gBtn.classList.add('is-pulled');
+      setTimeout(function(){ gBtn.classList.remove('is-pulled'); }, 220);
+    });
   }
 
   // Seamless infinite marquee for 'How the day goes' cards
