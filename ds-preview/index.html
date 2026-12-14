@@ -9,38 +9,35 @@
 <body>
 <!-- =====================================================================
      ЭТНО-ФЕРМА «ДЫХАНИЕ СЕВЕРА» — Новогодние каникулы 2–10 января 2027
-     Фирменный стиль ДС (северное сияние, красный скандинавский узор,
-     еловый зелёный, пунктирные карточки) + структура страницы дизайнера.
-     Блок T123 для Тильды (без привязки к домену).
+     Структура страницы дизайнера ФГ + спокойный северный этно-стиль ДС.
+     100% реальные фото «Дыхания Севера», без видео-блока, без привязки к домену.
+     Блок T123 для Тильды.
      ===================================================================== -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Montserrat:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
 #ds-holidays, #ds-holidays * { box-sizing: border-box; }
 #ds-holidays {
-  --navy: #09355D;
-  --navy-deep: #062542;
-  --red: #C42023;
-  --red-dark: #9E171A;
-  --red-btn: linear-gradient(180deg, #F02B28 0%, #C61B1A 100%);
-  --green: #3C820C;
-  --green-bright: #51B310;
-  --green-dark: #285B06;
-  --green-btn: linear-gradient(180deg, #5DC414 0%, #3E8E09 100%);
-  --ice-title: linear-gradient(180deg, #FFFFFF 0%, #C9EEFF 100%);
-  --gold: #FFE082;
-  --ink: #1A242D;
-  --ink-soft: rgba(26, 36, 45, 0.78);
-  --dashed: #B8C7D3;
-  --font-head: 'Unbounded', 'Montserrat', system-ui, sans-serif;
-  --font-body: 'Montserrat', system-ui, -apple-system, sans-serif;
+  --slate-dark: #1D3749;
+  --slate-deep: #142836;
+  --slate-mid: #2E536B;
+  --frost: #EDF2F5;
+  --frost-warm: #F5F2EC;
+  --white: #FFFFFF;
+  --ink: #1B2D3A;
+  --ink-soft: rgba(27, 45, 58, 0.76);
+  --gold: #FFE39B;
+  --cta-grad: linear-gradient(95deg, #E68A35 0%, #D46326 52%, #B54722 100%);
+  --cta-shadow: 0 14px 30px rgba(181, 71, 34, 0.34);
+  --card-shadow: 0 18px 40px rgba(29, 55, 73, 0.14);
+  --font-ui: 'Onest', system-ui, -apple-system, sans-serif;
   --font-hand: 'Caveat', cursive;
-  font-family: var(--font-body);
+  font-family: var(--font-ui);
   color: var(--ink);
-  background: var(--navy);
-  line-height: 1.5;
+  background: var(--frost);
+  line-height: 1.48;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
   position: relative;
@@ -50,57 +47,32 @@
 #ds-holidays button { font-family: inherit; cursor: pointer; }
 #ds-holidays img { max-width: 100%; display: block; }
 
-/* Container */
-#ds-holidays .ds-wrap { max-width: 1240px; margin: 0 auto; padding: 0 32px; }
-#ds-holidays .ds-sec { padding: 78px 0; position: relative; }
+/* Layout */
+#ds-holidays .ds-wrap { max-width: 1280px; margin: 0 auto; padding: 0 36px; }
+#ds-holidays .ds-sec { padding: 84px 0; position: relative; }
+#ds-holidays .ds-sec--light { background: var(--frost); color: var(--ink); }
+#ds-holidays .ds-sec--dark { background: var(--slate-dark); color: #fff; }
 
-/* Signature ДС Backgrounds */
-#ds-holidays .ds-bg-knit {
-  background-color: #B91D20;
-  background-image:
-    repeating-linear-gradient(45deg, rgba(255, 200, 90, 0.14) 0 4px, transparent 4px 28px),
-    repeating-linear-gradient(-45deg, rgba(255, 200, 90, 0.14) 0 4px, transparent 4px 28px),
-    repeating-linear-gradient(45deg, rgba(45, 110, 12, 0.16) 0 10px, transparent 10px 56px),
-    radial-gradient(circle at 50% 0%, rgba(255, 90, 70, 0.28), transparent 65%);
+/* Nested Dark Northern Ethno Island (same structure as ФГ designer) */
+#ds-holidays .ds-island {
+  background: linear-gradient(160deg, #1D3749 0%, #244459 100%);
   color: #fff;
-}
-#ds-holidays .ds-bg-spruce {
-  background: linear-gradient(180deg, #4B9B10 0%, #33720A 55%, #275A06 100%);
-  color: #fff;
-}
-#ds-holidays .ds-bg-navy {
-  background: linear-gradient(180deg, #09355D 0%, #062542 100%);
-  color: #fff;
-}
-
-/* Signature Pine-Tree Silhouette Divider (straight from ДС) */
-#ds-holidays .ds-trees-edge {
+  border-radius: 32px;
+  padding: 66px 46px;
+  box-shadow: 0 24px 56px rgba(20, 40, 54, 0.22);
   position: relative;
-  height: 46px;
-  margin-top: -45px;
-  z-index: 4;
-  background-repeat: repeat-x;
-  background-position: bottom center;
-  background-size: 160px 46px;
-  pointer-events: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 46'%3E%3Cpath fill='%234B9B10' d='M0 46 L0 36 L14 22 L8 22 L22 8 L36 22 L30 22 L44 36 L52 28 L66 14 L60 14 L74 2 L88 14 L82 14 L96 28 L104 36 L118 20 L112 20 L128 5 L144 20 L138 20 L154 36 L160 30 L160 46 Z'/%3E%3C/svg%3E");
+  overflow: hidden;
 }
-#ds-holidays .ds-trees-edge--navy {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 46'%3E%3Cpath fill='%2309355D' d='M0 46 L0 36 L14 22 L8 22 L22 8 L36 22 L30 22 L44 36 L52 28 L66 14 L60 14 L74 2 L88 14 L82 14 L96 28 L104 36 L118 20 L112 20 L128 5 L144 20 L138 20 L154 36 L160 30 L160 46 Z'/%3E%3C/svg%3E");
+/* Subtle northern ethno ornament strip at top of dark islands */
+#ds-holidays .ds-island::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; height: 6px;
+  background: repeating-linear-gradient(90deg, rgba(255,227,155,0.45) 0 12px, transparent 12px 18px, rgba(174,218,238,0.35) 18px 26px, transparent 26px 34px);
 }
 
-/* Signature Dashed-Border White Card (from ДС pricing & modal) */
-#ds-holidays .ds-card-dashed {
-  background: #fff;
-  color: var(--ink);
-  border-radius: 22px;
-  outline: 1.5px dashed var(--dashed);
-  outline-offset: -9px;
-  box-shadow: 0 18px 42px rgba(10, 20, 30, 0.24);
-}
-
-/* Section Headers */
-#ds-holidays .ds-head { text-align: center; max-width: 820px; margin: 0 auto 44px; }
+/* Headings */
+#ds-holidays .ds-head { text-align: center; max-width: 780px; margin: 0 auto 44px; }
 #ds-holidays .ds-eyebrow {
   font-family: var(--font-hand);
   font-size: 30px;
@@ -110,888 +82,518 @@
   line-height: 1.1;
 }
 #ds-holidays .ds-h2 {
-  font-family: var(--font-head);
   font-weight: 800;
-  font-size: clamp(24px, 3.2vw, 38px);
-  line-height: 1.18;
-  letter-spacing: -0.01em;
-  text-transform: uppercase;
-  color: #fff;
-  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.22);
+  font-size: clamp(28px, 3.6vw, 44px);
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  color: var(--slate-dark);
 }
+#ds-holidays .ds-sec--dark .ds-h2,
+#ds-holidays .ds-island .ds-h2 { color: #fff; }
 #ds-holidays .ds-sub {
   margin-top: 14px;
-  font-size: 16px;
+  font-size: 16.5px;
   line-height: 1.55;
-  color: rgba(255, 255, 255, 0.9);
+  color: var(--ink-soft);
 }
+#ds-holidays .ds-sec--dark .ds-sub,
+#ds-holidays .ds-island .ds-sub { color: rgba(237, 242, 245, 0.86); }
 
-/* Signature ДС Glossy Pill Buttons (Red & Green) */
+/* Pill CTA Buttons (exact ФГ shape, warm ethno amber-copper fill) */
 #ds-holidays .ds-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
-  padding: 18px 34px;
-  border-radius: 100px;
+  padding: 18px 38px;
+  border-radius: 50px;
   border: none;
+  background: var(--cta-grad);
   color: #fff;
-  font-family: var(--font-head);
-  font-size: 13.5px;
+  font-size: 14px;
   font-weight: 700;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
-  position: relative;
-  overflow: hidden;
+  box-shadow: var(--cta-shadow);
   transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
 }
-#ds-holidays .ds-btn::before {
-  content: "";
-  position: absolute;
-  top: 0; left: 0; right: 0; height: 48%;
-  background: linear-gradient(180deg, rgba(255,255,255,0.22) 0%, transparent 100%);
-  pointer-events: none;
+#ds-holidays .ds-btn:hover { transform: translateY(-2px); box-shadow: 0 18px 36px rgba(181, 71, 34, 0.44); filter: brightness(1.05); }
+#ds-holidays .ds-btn--cream {
+  background: #FFF8EE;
+  color: var(--slate-dark);
+  box-shadow: 0 12px 28px rgba(20, 40, 54, 0.26);
 }
-#ds-holidays .ds-btn--red {
-  background: var(--red-btn);
-  box-shadow: 0 14px 30px rgba(198, 27, 26, 0.44);
-}
-#ds-holidays .ds-btn--green {
-  background: var(--green-btn);
-  box-shadow: 0 14px 30px rgba(62, 142, 9, 0.42);
-}
-#ds-holidays .ds-btn--white {
-  background: #fff;
-  color: var(--red-dark);
-  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.22);
-}
-#ds-holidays .ds-btn:hover { transform: translateY(-2px); filter: brightness(1.06); }
+#ds-holidays .ds-btn--cream:hover { background: #fff; }
 
-/* ================= STICKY TOPBAR (EXACT ДС NAVY BAR) ================= */
-#ds-holidays .ds-topbar {
-  position: sticky;
-  top: 0;
-  z-index: 60;
-  background: rgba(9, 53, 93, 0.96);
-  backdrop-filter: blur(10px);
-  border-bottom: 1px solid rgba(174, 230, 255, 0.16);
-}
-#ds-holidays .ds-topbar-inner {
-  height: 68px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 18px;
-}
-#ds-holidays .ds-brand {
-  display: flex;
-  align-items: center;
-  gap: 11px;
-}
-#ds-holidays .ds-brand img {
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
-  object-fit: contain;
-}
-#ds-holidays .ds-brand-name {
-  font-family: var(--font-head);
-  font-size: 13.5px;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: #fff;
-  line-height: 1.15;
-}
-#ds-holidays .ds-brand-sub {
-  display: block;
-  font-family: var(--font-body);
-  font-size: 11px;
-  font-weight: 500;
-  text-transform: none;
-  color: #AEE6FF;
-  margin-top: 2px;
-}
-#ds-holidays .ds-nav-links {
-  display: flex;
-  align-items: center;
-  gap: 22px;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(174, 230, 255, 0.18);
-  padding: 9px 22px;
-  border-radius: 50px;
-  font-size: 13px;
-  font-weight: 600;
-  color: rgba(255,255,255,0.92);
-}
-#ds-holidays .ds-nav-links a:hover { color: var(--gold); }
-#ds-holidays .ds-phone {
-  font-size: 14.5px;
-  font-weight: 700;
-  color: #fff;
-  white-space: nowrap;
-}
-#ds-holidays .ds-phone:hover { color: var(--gold); }
-
-/* ================= 1. HERO (AURORA NIGHT SCENE) ================= */
+/* ================= 1. HERO + TOP GARLAND (EXACT ФГ STRUCTURE, REAL DS CHUM PHOTO) ================= */
 #ds-holidays .ds-hero {
   position: relative;
-  min-height: 760px;
+  min-height: 820px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   color: #fff;
   background:
-    linear-gradient(180deg, rgba(6, 26, 48, 0.56) 0%, rgba(6, 26, 48, 0.34) 42%, rgba(6, 26, 48, 0.82) 100%),
-    url('https://profootball1987-hub.github.io/fg-videos/ds-img/hero_aurora.jpg') center 58% / cover no-repeat;
+    linear-gradient(180deg, rgba(16, 34, 48, 0.72) 0%, rgba(22, 46, 64, 0.56) 46%, rgba(18, 36, 50, 0.88) 100%),
+    url('https://profootball1987-hub.github.io/fg-videos/ds-img/hero_chum.jpg') center 52% / cover no-repeat;
   overflow: hidden;
-  padding: 58px 0 42px;
+  padding-bottom: 34px;
 }
-#ds-holidays .ds-snow {
+
+/* Warm String-Light Garland (just like ФГ designer) */
+#ds-holidays .ds-garland {
   position: absolute;
-  inset: 0;
+  top: 0; left: 0; right: 0;
+  height: 38px;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
   pointer-events: none;
-  z-index: 2;
-  overflow: hidden;
+  z-index: 4;
+  border-top: 2px solid rgba(255, 232, 180, 0.28);
+}
+#ds-holidays .ds-bulb {
+  width: 9px;
+  height: 14px;
+  border-radius: 50% 50% 50% 50% / 35% 35% 65% 65%;
+  margin-top: 4px;
+  background: #FFE5A0;
+  box-shadow: 0 0 14px 3px rgba(255, 224, 138, 0.85);
+  animation: dsGlow 2.4s ease-in-out infinite alternate;
+}
+#ds-holidays .ds-bulb:nth-child(even) { background: #FFD07B; animation-delay: 0.9s; }
+#ds-holidays .ds-garland.is-off .ds-bulb { opacity: 0.22; box-shadow: none; animation: none; }
+@keyframes dsGlow { 0% { opacity: 0.55; transform: scale(0.95); } 100% { opacity: 1; transform: scale(1.08); } }
+
+/* Subtle Snowfall */
+#ds-holidays .ds-snow {
+  position: absolute; inset: 0; pointer-events: none; z-index: 2; overflow: hidden;
 }
 #ds-holidays .ds-flake {
-  position: absolute;
-  top: -10px;
-  background: rgba(255, 255, 255, 0.85);
+  position: absolute; top: -10px;
+  background: rgba(255, 255, 255, 0.8);
   border-radius: 50%;
   animation: dsFall linear infinite;
 }
 @keyframes dsFall {
   0% { transform: translateY(-10px) translateX(0); opacity: 0; }
-  12% { opacity: 0.85; }
+  15% { opacity: 0.82; }
   90% { opacity: 0.65; }
-  100% { transform: translateY(780px) translateX(26px); opacity: 0; }
+  100% { transform: translateY(840px) translateX(24px); opacity: 0; }
 }
-#ds-holidays .ds-hero-body {
-  position: relative;
-  z-index: 5;
-  text-align: center;
-  max-width: 960px;
-  margin: 18px auto 26px;
-  padding: 0 20px;
+
+/* Navbar (exact ФГ pill navbar) */
+#ds-holidays .ds-nav { position: relative; z-index: 6; padding-top: 28px; }
+#ds-holidays .ds-nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+#ds-holidays .ds-brand { display: flex; align-items: center; gap: 12px; }
+#ds-holidays .ds-brand img {
+  width: 50px; height: 50px; border-radius: 50%; object-fit: contain;
+  background: rgba(255,255,255,0.12); padding: 2px;
 }
-#ds-holidays .ds-hero-eyebrow {
-  font-size: clamp(14px, 1.8vw, 19px);
+#ds-holidays .ds-brand-name { font-size: 16px; font-weight: 800; line-height: 1.15; color: #fff; letter-spacing: -0.01em; }
+#ds-holidays .ds-brand-sub { display: block; font-size: 11.5px; font-weight: 500; color: rgba(237, 242, 245, 0.78); margin-top: 2px; }
+#ds-holidays .ds-pill-menu {
+  display: flex; align-items: center; gap: 26px;
+  background: rgba(20, 40, 54, 0.74);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(10px);
+  padding: 13px 28px;
+  border-radius: 50px;
+  font-size: 14px;
   font-weight: 600;
-  color: #E2F6FF;
-  margin-bottom: 14px;
-  text-shadow: 0 2px 12px rgba(0,0,0,0.5);
+}
+#ds-holidays .ds-pill-menu a { color: rgba(255,255,255,0.92); transition: color 0.18s; }
+#ds-holidays .ds-pill-menu a:hover { color: var(--gold); }
+#ds-holidays .ds-nav-right { display: flex; align-items: center; gap: 12px; }
+#ds-holidays .ds-phone { font-size: 15.5px; font-weight: 700; color: #fff; white-space: nowrap; }
+#ds-holidays .ds-phone:hover { color: var(--gold); }
+#ds-holidays .ds-garland-btn {
+  width: 34px; height: 34px; border-radius: 50%;
+  border: 1px solid rgba(255, 227, 155, 0.45);
+  background: rgba(20, 40, 54, 0.65);
+  color: var(--gold);
+  font-size: 14px;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+
+/* Hero Center Stack */
+#ds-holidays .ds-hero-body {
+  position: relative; z-index: 5; text-align: center;
+  max-width: 880px; margin: 48px auto 34px; padding: 0 20px;
 }
 #ds-holidays .ds-h1 {
-  font-family: var(--font-head);
   font-weight: 800;
-  font-size: clamp(30px, 5.4vw, 62px);
-  line-height: 1.08;
-  letter-spacing: -0.01em;
-  text-transform: uppercase;
-  background: var(--ice-title);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  filter: drop-shadow(0 6px 24px rgba(4, 22, 42, 0.7));
-}
-#ds-holidays .ds-hero-brandline {
-  margin-top: 14px;
-  font-family: var(--font-head);
-  font-size: clamp(14px, 1.9vw, 21px);
-  font-weight: 700;
+  font-size: clamp(34px, 5.4vw, 64px);
+  line-height: 1.06;
+  letter-spacing: -0.03em;
   color: #fff;
-  text-shadow: 0 3px 14px rgba(0, 0, 0, 0.65);
+  text-shadow: 0 8px 28px rgba(10, 24, 36, 0.45);
 }
-#ds-holidays .ds-hero-brandline span { color: var(--gold); }
+#ds-holidays .ds-h1 span { display: block; color: var(--gold); margin-top: 6px; }
 #ds-holidays .ds-hero-sub {
-  margin: 16px auto 28px;
-  max-width: 660px;
-  font-size: 16px;
-  line-height: 1.55;
-  color: rgba(242, 250, 255, 0.94);
-  text-shadow: 0 2px 10px rgba(0,0,0,0.65);
+  margin: 22px auto 30px;
+  max-width: 640px;
+  font-size: clamp(15.5px, 1.8vw, 18.5px);
+  line-height: 1.52;
+  color: rgba(245, 248, 250, 0.94);
+  text-shadow: 0 2px 12px rgba(10, 24, 36, 0.5);
 }
-#ds-holidays .ds-hero-ctas {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 16px;
-}
-#ds-holidays .ds-hero-price {
-  margin-top: 20px;
-  display: inline-block;
-  padding: 9px 22px;
-  border-radius: 50px;
-  background: rgba(6, 28, 52, 0.72);
-  border: 1px solid rgba(255, 224, 130, 0.4);
-  backdrop-filter: blur(8px);
-  font-size: 16px;
-  font-weight: 700;
-}
-#ds-holidays .ds-hero-price strong { color: var(--gold); font-size: 19px; }
+#ds-holidays .ds-hero-price { margin-top: 18px; font-size: 18px; font-weight: 700; color: #fff; }
+#ds-holidays .ds-hero-price strong { color: var(--gold); font-size: 21px; }
+#ds-holidays .ds-hero-price span { color: rgba(237, 242, 245, 0.86); font-weight: 500; }
+
+/* Hero Bottom Meta Badges */
 #ds-holidays .ds-hero-meta {
-  position: relative;
-  z-index: 5;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
-  margin-top: 16px;
+  position: relative; z-index: 5;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 14px;
 }
 #ds-holidays .ds-meta-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  padding: 11px 18px;
-  border-radius: 50px;
-  background: rgba(6, 28, 52, 0.76);
-  border: 1px solid rgba(174, 230, 255, 0.28);
+  display: inline-flex; align-items: center; gap: 9px;
+  padding: 12px 20px; border-radius: 50px;
+  background: rgba(20, 40, 54, 0.68);
+  border: 1px solid rgba(255, 255, 255, 0.18);
   backdrop-filter: blur(8px);
-  font-size: 13px;
-  font-weight: 600;
-  color: #fff;
+  font-size: 14px; font-weight: 600; color: #fff;
 }
+#ds-holidays .ds-meta-pill svg { width: 18px; height: 18px; color: var(--gold); flex-shrink: 0; }
+#ds-holidays .ds-scroll-down {
+  position: relative; z-index: 5; display: block; width: 32px; margin: 20px auto 0;
+  text-align: center; font-size: 22px; color: rgba(255,255,255,0.72);
+  animation: dsBounce 1.8s ease-in-out infinite;
+}
+@keyframes dsBounce { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
 
-/* ================= GREEN RUNNING MARQUEE (EXACT ДС) ================= */
-#ds-holidays .ds-marquee {
-  background: var(--green-bright);
-  color: #fff;
-  padding: 12px 0;
-  overflow: hidden;
-  white-space: nowrap;
-  border-top: 2px solid rgba(255,255,255,0.22);
-  border-bottom: 2px solid rgba(0,0,0,0.12);
-}
-#ds-holidays .ds-marquee-track {
-  display: inline-flex;
-  gap: 34px;
-  font-family: var(--font-head);
-  font-size: 13.5px;
-  font-weight: 700;
-  animation: dsMarquee 26s linear infinite;
-}
-@keyframes dsMarquee {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
-}
-
-/* ================= 2. ANIMALS — POLAROIDS ON CLOTHESPINS (EXACT ДС) ================= */
-#ds-holidays .ds-polaroids {
+/* ================= 2. ANIMALS — 2×5 STAGGERED GRID (EXACT ФГ LAYOUT, 100% REAL DS PHOTOS) ================= */
+#ds-holidays .ds-animals-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 34px 22px;
-  padding-top: 12px;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 28px 18px;
 }
-#ds-holidays .ds-polaroid {
-  position: relative;
-  background: #fff;
-  padding: 12px 12px 18px;
-  border-radius: 8px;
-  box-shadow: 0 18px 34px rgba(45, 5, 5, 0.34);
-  cursor: pointer;
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-#ds-holidays .ds-polaroid:nth-child(odd) { transform: rotate(-1.8deg); }
-#ds-holidays .ds-polaroid:nth-child(even) { transform: rotate(1.6deg) translateY(10px); }
-#ds-holidays .ds-polaroid:hover { transform: rotate(0deg) translateY(-6px) scale(1.02); box-shadow: 0 24px 44px rgba(45, 5, 5, 0.44); z-index: 3; }
-/* Wooden clothespin */
-#ds-holidays .ds-polaroid::before {
-  content: "";
-  position: absolute;
-  top: -16px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 14px;
-  height: 30px;
-  border-radius: 3px;
-  background: linear-gradient(90deg, #C78C47 0%, #E7B168 48%, #B47835 100%);
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.32);
-  z-index: 2;
-}
-#ds-holidays .ds-polaroid-img {
-  aspect-ratio: 3 / 3.6;
+#ds-holidays .ds-animal-card { cursor: pointer; transition: transform 0.25s ease; }
+#ds-holidays .ds-animal-card:nth-child(2),
+#ds-holidays .ds-animal-card:nth-child(4) { transform: translateY(20px); }
+#ds-holidays .ds-animal-card:hover { transform: translateY(-6px); }
+#ds-holidays .ds-animal-photo {
+  border-radius: 18px;
   overflow: hidden;
-  border-radius: 4px;
-  background: #DCE8F2;
+  aspect-ratio: 3 / 4;
+  background: #D5E0E8;
+  box-shadow: var(--card-shadow);
 }
-#ds-holidays .ds-polaroid-img img { width: 100%; height: 100%; object-fit: cover; }
-#ds-holidays .ds-polaroid-cap {
+#ds-holidays .ds-animal-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.45s ease; }
+#ds-holidays .ds-animal-card:hover .ds-animal-photo img { transform: scale(1.05); }
+#ds-holidays .ds-animal-name {
   margin-top: 11px;
   text-align: center;
   font-family: var(--font-hand);
-  font-size: 25px;
+  font-size: 26px;
   font-weight: 700;
-  color: var(--navy);
-  line-height: 1.05;
+  color: var(--slate-dark);
+  line-height: 1.08;
 }
 
-/* ================= 3. HOW THE DAY GOES (SPRUCE GREEN + DASHED CARDS) ================= */
+/* ================= 3. HOW THE DAY GOES (DARK ROUNDED ISLAND — EXACT ФГ) ================= */
 #ds-holidays .ds-steps-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 20px;
 }
 #ds-holidays .ds-step-card {
-  padding: 18px 18px 26px;
-  display: flex;
-  flex-direction: column;
-}
-#ds-holidays .ds-step-photo-wrap { position: relative; margin-bottom: 22px; }
-#ds-holidays .ds-step-photo {
-  border-radius: 14px;
-  overflow: hidden;
-  aspect-ratio: 4 / 3;
-  background: #DCE8F2;
-}
-#ds-holidays .ds-step-photo img { width: 100%; height: 100%; object-fit: cover; }
-#ds-holidays .ds-step-num {
-  position: absolute;
-  left: 50%;
-  bottom: -18px;
-  transform: translateX(-50%);
-  width: 38px;
-  height: 38px;
-  border-radius: 12px;
-  background: var(--red-btn);
-  color: #fff;
-  font-family: var(--font-head);
-  font-size: 15px;
-  font-weight: 700;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: 3px solid #fff;
-  box-shadow: 0 8px 16px rgba(198, 27, 26, 0.35);
-}
-#ds-holidays .ds-step-title {
-  font-family: var(--font-head);
-  font-size: 14.5px;
-  font-weight: 700;
-  color: var(--navy);
-  text-align: center;
-  margin-bottom: 8px;
-  line-height: 1.3;
-}
-#ds-holidays .ds-step-desc {
-  font-size: 13.5px;
-  line-height: 1.5;
-  color: var(--ink-soft);
-  text-align: center;
-}
-
-/* Schedule Strip */
-#ds-holidays .ds-schedule {
-  margin-top: 42px;
-  padding: 28px 24px;
-  border-radius: 22px;
-  background: rgba(9, 45, 10, 0.36);
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  text-align: center;
-}
-#ds-holidays .ds-schedule-title {
-  font-family: var(--font-head);
-  font-size: 17px;
-  font-weight: 700;
-  color: var(--gold);
-  margin-bottom: 16px;
-}
-#ds-holidays .ds-times { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
-#ds-holidays .ds-time-chip {
-  padding: 11px 20px;
-  border-radius: 50px;
-  background: #fff;
-  color: var(--navy);
-  font-family: var(--font-head);
-  font-size: 14px;
-  font-weight: 700;
-  border: none;
-  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.16);
-  transition: transform 0.18s, background 0.18s, color 0.18s;
-}
-#ds-holidays .ds-time-chip:hover { transform: translateY(-2px); background: var(--gold); color: var(--navy-deep); }
-
-/* ================= 4. PRICING & BENEFITS (CRIMSON KNIT + DASHED CARDS) ================= */
-#ds-holidays .ds-tabs {
-  display: flex;
-  justify-content: center;
-  gap: 12px;
-  margin-bottom: 28px;
-}
-#ds-holidays .ds-tab-btn {
-  padding: 12px 26px;
-  border-radius: 50px;
-  border: 2px solid rgba(255, 255, 255, 0.55);
-  background: transparent;
-  color: #fff;
-  font-family: var(--font-head);
-  font-size: 13.5px;
-  font-weight: 700;
-  transition: background 0.2s, color 0.2s, border-color 0.2s;
-}
-#ds-holidays .ds-tab-btn.is-active {
-  background: #fff;
-  color: var(--red-dark);
-  border-color: #fff;
-}
-#ds-holidays .ds-tab-panel { display: none; max-width: 900px; margin: 0 auto; }
-#ds-holidays .ds-tab-panel.is-active { display: block; }
-
-#ds-holidays .ds-price-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 22px;
-}
-#ds-holidays .ds-price-card {
-  padding: 32px 28px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  position: relative;
-}
-#ds-holidays .ds-hit-badge {
-  position: absolute;
-  top: 18px;
-  right: 18px;
-  padding: 5px 14px;
-  border-radius: 50px;
-  background: var(--green-bright);
-  color: #fff;
-  font-family: var(--font-head);
-  font-size: 11px;
-  font-weight: 700;
-  text-transform: uppercase;
-}
-#ds-holidays .ds-price-card h3 {
-  font-family: var(--font-head);
-  font-size: 19px;
-  color: var(--navy);
-  margin-bottom: 14px;
-  padding-right: 70px;
-}
-#ds-holidays .ds-check-list {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 9px;
-  margin-bottom: 22px;
-  font-size: 14px;
-  color: var(--ink-soft);
-}
-#ds-holidays .ds-check-list li::before {
-  content: "✓ ";
-  color: var(--red);
-  font-weight: 800;
-}
-#ds-holidays .ds-price-num {
-  font-family: var(--font-head);
-  font-size: 28px;
-  font-weight: 800;
-  color: var(--navy);
-  margin-bottom: 16px;
-}
-#ds-holidays .ds-benefit-list {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-#ds-holidays .ds-benefit-row {
-  padding: 20px 26px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 18px;
-}
-#ds-holidays .ds-benefit-pill {
-  flex-shrink: 0;
-  padding: 8px 18px;
-  border-radius: 50px;
-  background: #E9F6E0;
-  color: var(--green-dark);
-  font-family: var(--font-head);
-  font-size: 13px;
-  font-weight: 700;
-}
-
-/* ================= 5. REVIEWS & 6. GALLERY (SPRUCE GREEN) ================= */
-#ds-holidays .ds-rating-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  background: #fff;
-  color: var(--navy);
-  padding: 10px 22px;
-  border-radius: 50px;
-  margin-top: 16px;
-  font-size: 13.5px;
-  font-weight: 700;
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
-}
-#ds-holidays .ds-stars { color: #F59E0B; letter-spacing: 2px; font-size: 15px; }
-#ds-holidays .ds-reviews-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 18px;
-}
-#ds-holidays .ds-review-card {
-  padding: 24px 20px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 12px;
-}
-#ds-holidays .ds-rev-top { display: flex; align-items: center; gap: 11px; }
-#ds-holidays .ds-rev-ava {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  background: var(--navy);
-  color: var(--gold);
-  font-family: var(--font-head);
-  font-size: 13px;
-  font-weight: 700;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-#ds-holidays .ds-rev-name { font-weight: 700; font-size: 14px; color: var(--navy); }
-#ds-holidays .ds-rev-meta { font-size: 11.5px; color: rgba(26,36,45,0.55); }
-#ds-holidays .ds-rev-text { font-size: 13.5px; line-height: 1.52; color: var(--ink-soft); }
-#ds-holidays .ds-rev-src { font-size: 11.5px; font-weight: 700; color: var(--green-dark); padding-top: 10px; border-top: 1px dashed var(--dashed); }
-
-/* Bento Family Gallery */
-#ds-holidays .ds-bento-top {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
-  margin-bottom: 18px;
-}
-#ds-holidays .ds-bento-bot {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-}
-#ds-holidays .ds-bento-item {
-  border-radius: 20px;
-  overflow: hidden;
-  border: 4px solid rgba(255,255,255,0.92);
-  box-shadow: 0 18px 36px rgba(10, 35, 5, 0.3);
-  cursor: pointer;
-}
-#ds-holidays .ds-bento-top .ds-bento-item { aspect-ratio: 16 / 10; }
-#ds-holidays .ds-bento-bot .ds-bento-item { aspect-ratio: 4 / 4.2; }
-#ds-holidays .ds-bento-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
-#ds-holidays .ds-bento-item:hover img { transform: scale(1.04); }
-
-/* ================= 7. RULES (CRIMSON KNIT) ================= */
-#ds-holidays .ds-rules-grid {
-  display: grid;
-  grid-template-columns: 5fr 7fr;
-  gap: 22px;
-}
-#ds-holidays .ds-rule-card { padding: 30px; }
-#ds-holidays .ds-rule-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 8px 16px;
-  border-radius: 50px;
-  font-family: var(--font-head);
-  font-size: 13px;
-  font-weight: 700;
-  margin-bottom: 16px;
-}
-#ds-holidays .ds-rule-badge--ok { background: #E3F6DA; color: var(--green-dark); }
-#ds-holidays .ds-rule-badge--no { background: #FCE6E6; color: var(--red-dark); }
-#ds-holidays .ds-rule-list { list-style: none; display: flex; flex-direction: column; gap: 11px; font-size: 14px; color: var(--ink-soft); }
-#ds-holidays .ds-rule-list li { display: flex; align-items: flex-start; gap: 10px; }
-
-/* ================= 8. FAQ (SPRUCE GREEN — EXACT ДС STYLE) ================= */
-#ds-holidays .ds-faq-list {
-  max-width: 860px;
-  margin: 0 auto;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-#ds-holidays .ds-faq-item {
   background: #fff;
   color: var(--ink);
   border-radius: 20px;
-  box-shadow: 0 10px 26px rgba(10, 35, 5, 0.22);
-  overflow: hidden;
+  padding: 14px 16px 24px;
+  box-shadow: 0 16px 36px rgba(10, 24, 36, 0.24);
+  display: flex; flex-direction: column;
+}
+#ds-holidays .ds-step-photo-wrap { position: relative; margin-bottom: 22px; }
+#ds-holidays .ds-step-photo {
+  border-radius: 14px; overflow: hidden; aspect-ratio: 4 / 3; background: #DCE6ED;
+}
+#ds-holidays .ds-step-photo img { width: 100%; height: 100%; object-fit: cover; }
+#ds-holidays .ds-step-num {
+  position: absolute; left: 50%; bottom: -17px; transform: translateX(-50%);
+  width: 36px; height: 36px; border-radius: 10px;
+  background: var(--frost);
+  color: var(--slate-dark);
+  font-size: 16px; font-weight: 800;
+  display: flex; align-items: center; justify-content: center;
+  border: 3px solid #fff;
+  box-shadow: 0 6px 14px rgba(20, 40, 54, 0.22);
+}
+#ds-holidays .ds-step-title { font-size: 17px; font-weight: 700; color: var(--slate-dark); text-align: center; margin-bottom: 8px; line-height: 1.28; }
+#ds-holidays .ds-step-desc { font-size: 14px; line-height: 1.5; color: var(--ink-soft); text-align: center; }
+
+/* Hourly Schedule Strip */
+#ds-holidays .ds-schedule {
+  margin-top: 42px; padding-top: 32px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  text-align: center;
+}
+#ds-holidays .ds-schedule-title { font-size: 19px; font-weight: 700; color: #fff; margin-bottom: 18px; }
+#ds-holidays .ds-times { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+#ds-holidays .ds-time-chip {
+  padding: 11px 22px; border-radius: 14px;
+  background: var(--frost); color: var(--slate-dark);
+  font-size: 15px; font-weight: 700; border: none;
+  transition: transform 0.18s, background 0.18s;
+}
+#ds-holidays .ds-time-chip:hover { transform: translateY(-2px); background: var(--gold); }
+
+/* ================= 4. PRICING & TABS (EXACT ФГ HORIZONTAL BARS) ================= */
+#ds-holidays .ds-tabs {
+  display: flex; justify-content: center; gap: 28px; margin-bottom: 30px;
+  border-bottom: 1px solid rgba(29, 55, 73, 0.14);
+}
+#ds-holidays .ds-tab-btn {
+  background: none; border: none; padding: 12px 6px 14px;
+  font-size: 16px; font-weight: 700;
+  color: rgba(27, 45, 58, 0.5);
+  border-bottom: 3px solid transparent; margin-bottom: -1px;
+  transition: color 0.2s, border-color 0.2s;
+}
+#ds-holidays .ds-tab-btn.is-active { color: var(--slate-dark); border-bottom-color: #D46326; }
+#ds-holidays .ds-tab-panel { display: none; max-width: 920px; margin: 0 auto; }
+#ds-holidays .ds-tab-panel.is-active { display: block; }
+
+#ds-holidays .ds-price-bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 20px;
+  padding: 22px 28px; border-radius: 16px; margin-bottom: 14px;
+}
+#ds-holidays .ds-price-bar--main {
+  background: var(--slate-mid); color: #fff;
+  box-shadow: 0 14px 32px rgba(29, 55, 73, 0.18);
+}
+#ds-holidays .ds-price-bar--sub {
+  background: transparent; color: var(--ink);
+  border: 1.5px solid rgba(29, 55, 73, 0.24);
+}
+#ds-holidays .ds-price-label { font-size: 18px; font-weight: 700; }
+#ds-holidays .ds-price-hint { font-size: 14px; opacity: 0.84; margin-top: 3px; }
+#ds-holidays .ds-price-pill {
+  flex-shrink: 0; padding: 10px 22px; border-radius: 50px;
+  font-size: 17px; font-weight: 700; white-space: nowrap;
+}
+#ds-holidays .ds-price-bar--main .ds-price-pill { background: #fff; color: var(--slate-dark); }
+#ds-holidays .ds-price-bar--sub .ds-price-pill { background: #fff; color: var(--slate-dark); }
+#ds-holidays .ds-price-note {
+  margin-top: 16px; font-size: 14px; color: var(--ink-soft); text-align: center; line-height: 1.55;
+}
+#ds-holidays .ds-cta-center { text-align: center; margin-top: 32px; }
+
+/* ================= 5. REVIEWS ================= */
+#ds-holidays .ds-rating-pill {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: #fff; padding: 10px 20px; border-radius: 50px;
+  box-shadow: 0 8px 22px rgba(29, 55, 73, 0.09);
+  margin-top: 16px; font-size: 14px; font-weight: 700; color: var(--slate-dark);
+}
+#ds-holidays .ds-stars { color: #E89B25; letter-spacing: 2px; font-size: 15px; }
+#ds-holidays .ds-reviews-track { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+#ds-holidays .ds-review-card {
+  background: #fff; border-radius: 18px; padding: 22px;
+  box-shadow: var(--card-shadow);
+  display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
+}
+#ds-holidays .ds-rev-top { display: flex; align-items: center; gap: 11px; }
+#ds-holidays .ds-rev-ava {
+  width: 40px; height: 40px; border-radius: 50%;
+  background: var(--slate-dark); color: var(--gold);
+  font-size: 13.5px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+#ds-holidays .ds-rev-name { font-weight: 700; font-size: 15px; color: var(--slate-dark); }
+#ds-holidays .ds-rev-meta { font-size: 12px; color: rgba(27,45,58,0.55); }
+#ds-holidays .ds-rev-text { font-size: 14px; line-height: 1.55; color: var(--ink-soft); }
+#ds-holidays .ds-rev-src { font-size: 12px; font-weight: 700; color: var(--slate-mid); padding-top: 10px; border-top: 1px solid var(--frost); }
+
+/* ================= 6. FAMILY BENTO GALLERY (2+3 EXACT ФГ) ================= */
+#ds-holidays .ds-bento-top { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-bottom: 18px; }
+#ds-holidays .ds-bento-bot { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+#ds-holidays .ds-bento-item {
+  border-radius: 18px; overflow: hidden; background: #D5E0E8;
+  box-shadow: var(--card-shadow); cursor: pointer;
+}
+#ds-holidays .ds-bento-top .ds-bento-item { aspect-ratio: 16 / 10; }
+#ds-holidays .ds-bento-bot .ds-bento-item { aspect-ratio: 4 / 4.2; }
+#ds-holidays .ds-bento-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.45s ease; }
+#ds-holidays .ds-bento-item:hover img { transform: scale(1.04); }
+
+/* ================= 7. RULES (DARK ISLAND — EXACT ФГ) ================= */
+#ds-holidays .ds-rules-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 22px; }
+#ds-holidays .ds-rule-card {
+  background: #fff; color: var(--ink); border-radius: 20px; padding: 28px 30px;
+  box-shadow: 0 16px 36px rgba(10, 24, 36, 0.22);
+}
+#ds-holidays .ds-rule-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 7px 16px; border-radius: 50px;
+  font-size: 14px; font-weight: 700; margin-bottom: 16px;
+}
+#ds-holidays .ds-rule-badge--ok { background: #E3F4EA; color: #1D6E42; }
+#ds-holidays .ds-rule-badge--no { background: #FCE8E6; color: #B42D2A; }
+#ds-holidays .ds-rule-list { list-style: none; display: flex; flex-direction: column; gap: 11px; font-size: 14.5px; color: var(--ink-soft); }
+#ds-holidays .ds-rule-list li { display: flex; align-items: flex-start; gap: 10px; }
+
+/* ================= 8. FAQ ACCORDION (EXACT ФГ) ================= */
+#ds-holidays .ds-faq-list { max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 9px; }
+#ds-holidays .ds-faq-item {
+  background: #fff; border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(29, 55, 73, 0.06); overflow: hidden;
 }
 #ds-holidays .ds-faq-q {
-  width: 100%;
-  background: none;
-  border: none;
-  padding: 20px 26px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  text-align: left;
-  font-family: var(--font-head);
-  font-size: 15px;
-  font-weight: 600;
-  color: var(--navy);
+  width: 100%; background: none; border: none; padding: 20px 24px;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  text-align: left; font-size: 16px; font-weight: 700; color: var(--slate-dark);
 }
 #ds-holidays .ds-faq-plus {
-  font-size: 26px;
-  font-weight: 600;
-  color: var(--red);
-  line-height: 1;
-  transition: transform 0.25s ease;
-  flex-shrink: 0;
+  width: 30px; height: 30px; border-radius: 50%;
+  background: var(--frost); color: var(--slate-dark);
+  font-size: 20px; font-weight: 600;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
 }
-#ds-holidays .ds-faq-item.is-open .ds-faq-plus { transform: rotate(45deg); }
+#ds-holidays .ds-faq-item.is-open .ds-faq-plus { transform: rotate(45deg); background: #D46326; color: #fff; }
 #ds-holidays .ds-faq-a { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
-#ds-holidays .ds-faq-a-inner { padding: 0 26px 22px; font-size: 14.5px; line-height: 1.6; color: var(--ink-soft); }
+#ds-holidays .ds-faq-a-inner { padding: 0 24px 20px; font-size: 14.5px; line-height: 1.58; color: var(--ink-soft); }
 
-/* ================= 9. CONTACTS, MAP & FOOTER (DEEP ARCTIC NAVY) ================= */
-#ds-holidays .ds-contacts-grid {
-  display: grid;
-  grid-template-columns: 5fr 7fr;
-  gap: 24px;
-  align-items: stretch;
-}
+/* ================= 9. CONTACTS, MAP, BANNER & FOOTER ================= */
+#ds-holidays .ds-contacts-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 24px; align-items: stretch; }
 #ds-holidays .ds-contact-cards { display: flex; flex-direction: column; gap: 14px; }
 #ds-holidays .ds-contact-card {
-  padding: 22px 24px;
-  display: flex;
-  align-items: flex-start;
-  gap: 15px;
+  background: #fff; color: var(--ink); border-radius: 16px; padding: 20px 22px;
+  display: flex; align-items: flex-start; gap: 15px;
+  box-shadow: 0 12px 28px rgba(10, 24, 36, 0.2);
 }
 #ds-holidays .ds-contact-ico {
-  width: 44px;
-  height: 44px;
-  border-radius: 13px;
-  background: #EAF4FB;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 20px;
-  flex-shrink: 0;
+  width: 44px; height: 44px; border-radius: 12px;
+  display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0;
 }
-#ds-holidays .ds-contact-lbl { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: rgba(26,36,45,0.55); margin-bottom: 4px; }
-#ds-holidays .ds-contact-val { font-family: var(--font-head); font-size: 15px; font-weight: 700; color: var(--navy); line-height: 1.35; }
-#ds-holidays .ds-contact-sub { font-size: 13px; color: var(--ink-soft); margin-top: 4px; }
+#ds-holidays .ds-contact-ico--pin { background: #E3F4EA; }
+#ds-holidays .ds-contact-ico--tel { background: #FCE8EC; }
+#ds-holidays .ds-contact-ico--time { background: #FFF3D6; }
+#ds-holidays .ds-contact-lbl { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: rgba(27,45,58,0.52); margin-bottom: 3px; }
+#ds-holidays .ds-contact-val { font-size: 16.5px; font-weight: 700; color: var(--slate-dark); line-height: 1.3; }
+#ds-holidays .ds-contact-sub { font-size: 13.5px; color: var(--ink-soft); margin-top: 4px; }
 
 #ds-holidays .ds-map-box {
-  background: #E8F2F9;
-  border-radius: 22px;
-  overflow: hidden;
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.3);
-  display: flex;
-  flex-direction: column;
-  min-height: 360px;
+  background: var(--frost); border-radius: 18px; overflow: hidden;
+  box-shadow: 0 16px 36px rgba(10, 24, 36, 0.24);
+  display: flex; flex-direction: column; min-height: 360px;
 }
 #ds-holidays .ds-map-box iframe { width: 100%; flex: 1; min-height: 300px; border: 0; }
 #ds-holidays .ds-map-bar {
-  padding: 14px 20px;
-  background: #fff;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  flex-wrap: wrap;
+  padding: 14px 20px; background: #fff;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
 }
 #ds-holidays .ds-map-coords { font-size: 13px; color: var(--ink-soft); font-weight: 600; }
 #ds-holidays .ds-map-link {
-  padding: 10px 18px;
-  border-radius: 50px;
-  background: var(--green-bright);
-  color: #fff;
-  font-size: 13px;
-  font-weight: 700;
+  padding: 9px 18px; border-radius: 50px; background: #1B9E3E; color: #fff; font-size: 13px; font-weight: 700;
 }
 
 #ds-holidays .ds-socials {
-  margin-top: 30px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  flex-wrap: wrap;
+  margin-top: 30px; display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap;
 }
+#ds-holidays .ds-socials-lbl { font-size: 14px; color: rgba(237, 242, 245, 0.84); margin-right: 4px; }
 #ds-holidays .ds-soc-btn {
-  padding: 10px 18px;
-  border-radius: 50px;
-  background: rgba(255,255,255,0.12);
-  border: 1px solid rgba(174, 230, 255, 0.28);
-  color: #fff;
-  font-size: 13.5px;
-  font-weight: 700;
-  transition: background 0.18s, color 0.18s;
+  padding: 10px 18px; border-radius: 14px; background: #fff; color: var(--slate-dark);
+  font-size: 13.5px; font-weight: 700; transition: transform 0.18s, background 0.18s;
 }
-#ds-holidays .ds-soc-btn:hover { background: #fff; color: var(--navy); }
+#ds-holidays .ds-soc-btn:hover { transform: translateY(-2px); background: var(--gold); }
 
-/* Pre-Footer Festive Banner */
+/* Pre-Footer CTA Banner */
 #ds-holidays .ds-banner {
-  margin-top: 52px;
-  border-radius: 26px;
-  padding: 38px 42px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  box-shadow: 0 22px 46px rgba(0, 0, 0, 0.34);
-  border: 2px solid rgba(255, 224, 130, 0.35);
+  margin-top: 52px; border-radius: 24px; padding: 38px 44px;
+  background: var(--cta-grad);
+  display: flex; align-items: center; justify-content: space-between; gap: 26px;
+  box-shadow: 0 20px 44px rgba(10, 24, 36, 0.28);
 }
-#ds-holidays .ds-banner h3 {
-  font-family: var(--font-head);
-  font-size: clamp(20px, 2.5vw, 28px);
-  color: #fff;
-  line-height: 1.2;
-}
-#ds-holidays .ds-banner p { margin-top: 8px; font-size: 15px; color: rgba(255,255,255,0.92); }
+#ds-holidays .ds-banner h3 { font-size: clamp(22px, 2.8vw, 32px); font-weight: 800; color: #fff; line-height: 1.18; }
+#ds-holidays .ds-banner p { margin-top: 8px; font-size: 15.5px; color: rgba(255,255,255,0.92); }
 
 /* Footer */
 #ds-holidays .ds-footer {
-  background: var(--navy-deep);
-  color: rgba(230, 241, 248, 0.82);
-  padding: 50px 0 32px;
-  border-top: 1px solid rgba(174, 230, 255, 0.14);
+  background: var(--slate-deep); color: rgba(237, 242, 245, 0.8);
+  padding: 50px 0 32px; border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
-#ds-holidays .ds-footer-grid {
-  display: grid;
-  grid-template-columns: 4fr 3fr 5fr;
-  gap: 30px;
-  margin-bottom: 30px;
-}
-#ds-holidays .ds-footer-title {
-  font-family: var(--font-head);
-  font-size: 13.5px;
-  color: var(--gold);
-  margin-bottom: 12px;
-}
-#ds-holidays .ds-footer-links { list-style: none; display: flex; flex-direction: column; gap: 9px; font-size: 13.5px; }
+#ds-holidays .ds-footer-grid { display: grid; grid-template-columns: 4fr 3fr 5fr; gap: 30px; margin-bottom: 30px; }
+#ds-holidays .ds-footer-title { font-size: 14.5px; font-weight: 700; color: var(--gold); margin-bottom: 12px; }
+#ds-holidays .ds-footer-links { list-style: none; display: flex; flex-direction: column; gap: 9px; font-size: 14px; }
 #ds-holidays .ds-footer-links a:hover { color: var(--gold); }
 #ds-holidays .ds-footer-legal { font-size: 13px; line-height: 1.6; }
 #ds-holidays .ds-footer-copy {
-  padding-top: 20px;
-  border-top: 1px solid rgba(174, 230, 255, 0.14);
-  font-size: 12.5px;
-  color: rgba(230, 241, 248, 0.55);
-  text-align: center;
+  padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 12.5px; color: rgba(237, 242, 245, 0.54); text-align: center;
 }
 
 /* Floating MAX Button */
 #ds-holidays .ds-float-max {
-  position: fixed;
-  right: 22px;
-  bottom: 22px;
-  z-index: 90;
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  padding: 14px 22px;
-  border-radius: 50px;
+  position: fixed; right: 22px; bottom: 22px; z-index: 90;
+  display: inline-flex; align-items: center; gap: 9px;
+  padding: 14px 22px; border-radius: 50px;
   background: linear-gradient(110deg, #471aff 0%, #6e1aff 52%, #9500ff 100%);
-  color: #fff;
-  font-size: 14px;
-  font-weight: 700;
-  box-shadow: 0 12px 30px rgba(71, 26, 255, 0.44);
+  color: #fff; font-size: 14px; font-weight: 700;
+  box-shadow: 0 12px 30px rgba(71, 26, 255, 0.42);
 }
 #ds-holidays .ds-float-max:hover { transform: translateY(-2px); }
 
-/* Modals (Booking styled like ДС popup + Lightbox) */
+/* Modals */
 #ds-holidays .ds-modal-backdrop {
-  position: fixed;
-  inset: 0;
-  z-index: 120;
-  background: rgba(5, 22, 42, 0.78);
-  backdrop-filter: blur(6px);
-  display: none;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
+  position: fixed; inset: 0; z-index: 120;
+  background: rgba(12, 26, 36, 0.78); backdrop-filter: blur(6px);
+  display: none; align-items: center; justify-content: center; padding: 20px;
 }
 #ds-holidays .ds-modal-backdrop.is-open { display: flex; }
 #ds-holidays .ds-modal {
-  max-width: 460px;
-  width: 100%;
-  padding: 36px 32px;
-  position: relative;
+  background: #fff; color: var(--ink); border-radius: 24px;
+  max-width: 460px; width: 100%; padding: 32px; position: relative;
+  box-shadow: 0 28px 66px rgba(10, 24, 36, 0.44);
 }
 #ds-holidays .ds-modal-close {
-  position: absolute;
-  right: 16px;
-  top: 16px;
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  border: none;
-  background: #F1F5F9;
-  color: var(--navy);
-  font-size: 20px;
-  font-weight: 700;
+  position: absolute; right: 16px; top: 16px; width: 34px; height: 34px;
+  border-radius: 50%; border: none; background: var(--frost); color: var(--slate-dark);
+  font-size: 20px; font-weight: 700;
 }
-#ds-holidays .ds-modal h3 {
-  font-family: var(--font-head);
-  font-size: 20px;
-  text-transform: uppercase;
-  text-align: center;
-  color: var(--red);
-  margin-bottom: 8px;
-}
-#ds-holidays .ds-modal p { font-size: 13.5px; text-align: center; color: var(--ink-soft); margin-bottom: 18px; }
+#ds-holidays .ds-modal h3 { font-size: 22px; font-weight: 800; color: var(--slate-dark); margin-bottom: 8px; }
+#ds-holidays .ds-modal p { font-size: 14px; color: var(--ink-soft); margin-bottom: 18px; }
 #ds-holidays .ds-field { margin-bottom: 14px; }
-#ds-holidays .ds-field label { display: block; font-size: 12.5px; font-weight: 700; color: var(--navy); margin-bottom: 5px; }
+#ds-holidays .ds-field label { display: block; font-size: 13px; font-weight: 700; color: var(--slate-dark); margin-bottom: 5px; }
 #ds-holidays .ds-field select,
 #ds-holidays .ds-field input {
-  width: 100%;
-  padding: 12px 15px;
-  border-radius: 50px;
-  border: 1.5px solid #CBD8E2;
-  font-family: inherit;
-  font-size: 14px;
-  color: var(--ink);
-  background: #FAFBFD;
+  width: 100%; padding: 12px 14px; border-radius: 12px;
+  border: 1.5px solid #C8D7E2; font-family: inherit; font-size: 14.5px; color: var(--ink); background: #F9FBFD;
 }
 #ds-holidays .ds-lightbox-img {
-  display: block;
-  margin: 0 auto;
-  max-width: min(92vw, 760px);
-  max-height: 82vh;
-  border-radius: 16px;
-  border: 5px solid #fff;
-  box-shadow: 0 24px 60px rgba(0,0,0,0.55);
+  display: block; margin: 0 auto; max-width: min(92vw, 760px); max-height: 82vh;
+  border-radius: 18px; box-shadow: 0 24px 60px rgba(0,0,0,0.5);
 }
-#ds-holidays .ds-lightbox-cap {
-  margin-top: 14px;
-  text-align: center;
-  color: #fff;
-  font-family: var(--font-head);
-  font-size: 15px;
-}
+#ds-holidays .ds-lightbox-cap { margin-top: 14px; text-align: center; color: #fff; font-size: 16px; font-weight: 600; }
 
-/* ================= RESPONSIVE ================= */
-@media (max-width: 1060px) {
-  #ds-holidays .ds-nav-links { display: none; }
-  #ds-holidays .ds-polaroids,
+/* Responsive */
+@media (max-width: 1100px) {
+  #ds-holidays .ds-pill-menu { display: none; }
+  #ds-holidays .ds-animals-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #ds-holidays .ds-animal-card:nth-child(2),
+  #ds-holidays .ds-animal-card:nth-child(4) { transform: none; }
   #ds-holidays .ds-steps-grid,
-  #ds-holidays .ds-reviews-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #ds-holidays .ds-reviews-track { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 820px) {
   #ds-holidays .ds-wrap { padding: 0 18px; }
   #ds-holidays .ds-sec { padding: 56px 0; }
-  #ds-holidays .ds-hero { min-height: 660px; padding: 38px 0 32px; }
-  #ds-holidays .ds-brand-name { font-size: 11.5px; }
-  #ds-holidays .ds-phone { font-size: 13px; }
-  #ds-holidays .ds-polaroids { gap: 26px 14px; }
-  #ds-holidays .ds-polaroid:nth-child(odd),
-  #ds-holidays .ds-polaroid:nth-child(even) { transform: none; }
+  #ds-holidays .ds-island { padding: 40px 20px; border-radius: 24px; }
+  #ds-holidays .ds-hero { min-height: 680px; }
+  #ds-holidays .ds-brand-name { font-size: 14px; }
+  #ds-holidays .ds-phone { font-size: 13.5px; }
+  #ds-holidays .ds-animals-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 12px; }
   #ds-holidays .ds-steps-grid,
-  #ds-holidays .ds-price-grid,
-  #ds-holidays .ds-reviews-grid,
+  #ds-holidays .ds-reviews-track,
   #ds-holidays .ds-rules-grid,
   #ds-holidays .ds-contacts-grid,
   #ds-holidays .ds-footer-grid,
   #ds-holidays .ds-bento-top,
   #ds-holidays .ds-bento-bot { grid-template-columns: 1fr; }
-  #ds-holidays .ds-benefit-row { flex-direction: column; align-items: flex-start; }
+  #ds-holidays .ds-price-bar { flex-direction: column; align-items: flex-start; gap: 12px; padding: 18px 20px; }
   #ds-holidays .ds-banner { flex-direction: column; text-align: center; padding: 30px 22px; }
   #ds-holidays .ds-float-max { right: 14px; bottom: 14px; padding: 12px 18px; font-size: 13px; }
   #ds-holidays .ds-footer { padding-bottom: 84px; }
@@ -999,187 +601,195 @@
 </style>
 
 <div id="ds-holidays">
-  <!-- STICKY ARCTIC NAVY HEADER (EXACT ДС) -->
-  <header class="ds-topbar">
-    <div class="ds-wrap ds-topbar-inner">
-      <a href="#ds-holidays" class="ds-brand">
-        <img src="https://static.tildacdn.com/tild6466-3637-4366-b738-363563666637/logo_DS.png" alt="Дыхание Севера">
-        <div class="ds-brand-name">
-          Дыхание Севера
-          <span class="ds-brand-sub">с. Мальцево · 10 мин от Челнов</span>
-        </div>
-      </a>
-      <nav class="ds-nav-links" aria-label="Навигация">
-        <a href="#ds-animals">Животные</a>
-        <a href="#ds-program">Вас ждёт</a>
-        <a href="#ds-prices">Стоимость</a>
-        <a href="#ds-reviews">Отзывы</a>
-        <a href="#ds-contacts">Контакты</a>
-      </nav>
-      <a href="tel:+79274801414" class="ds-phone">+7 (927) 480-14-14</a>
-    </div>
-  </header>
-
-  <!-- 1. HERO (AURORA NIGHT SCENE + RED/GREEN ДС BUTTONS) -->
+  <!-- 1. HERO (REAL EVENING CHUM + WARM GARLAND LIKE ФГ) -->
   <section class="ds-hero">
+    <div class="ds-garland" id="dsGarland" aria-hidden="true">
+      <span class="ds-bulb"></span><span class="ds-bulb"></span><span class="ds-bulb"></span><span class="ds-bulb"></span>
+      <span class="ds-bulb"></span><span class="ds-bulb"></span><span class="ds-bulb"></span><span class="ds-bulb"></span>
+      <span class="ds-bulb"></span><span class="ds-bulb"></span><span class="ds-bulb"></span><span class="ds-bulb"></span>
+      <span class="ds-bulb"></span><span class="ds-bulb"></span><span class="ds-bulb"></span><span class="ds-bulb"></span>
+    </div>
     <div class="ds-snow" id="dsSnow" aria-hidden="true"></div>
-    <div class="ds-hero-body">
-      <div class="ds-hero-eyebrow">для семей и разовых посещений · от 1 человека</div>
-      <h1 class="ds-h1">Новогодние каникулы</h1>
-      <div class="ds-hero-brandline">на семейной ферме <span>«ДЫХАНИЕ СЕВЕРА»</span></div>
-      <p class="ds-hero-sub">
-        Настоящая зимняя сказка в 10 минутах от Набережных Челнов: обнимашки с сибирскими хаски, кормление северных оленей ягелем с рук и горячий северный чай в тёплом чуме.
-      </p>
-      <div class="ds-hero-ctas">
-        <button type="button" class="ds-btn ds-btn--red" data-open-booking>✓ Забронировать</button>
-        <a href="#ds-program" class="ds-btn ds-btn--green">↗ Смотреть программу</a>
+
+    <header class="ds-nav">
+      <div class="ds-wrap ds-nav-inner">
+        <a href="#ds-holidays" class="ds-brand">
+          <img src="https://static.tildacdn.com/tild6466-3637-4366-b738-363563666637/logo_DS.png" alt="Дыхание Севера">
+          <div class="ds-brand-name">
+            Дыхание Севера
+            <span class="ds-brand-sub">этно-ферма · с. Мальцево</span>
+          </div>
+        </a>
+
+        <nav class="ds-pill-menu" aria-label="Навигация">
+          <a href="#ds-animals">Животные</a>
+          <a href="#ds-program">Вас ждёт</a>
+          <a href="#ds-prices">Стоимость</a>
+          <a href="#ds-reviews">Отзывы</a>
+          <a href="#ds-contacts">Контакты</a>
+        </nav>
+
+        <div class="ds-nav-right">
+          <a href="tel:+79274801414" class="ds-phone">+7 (927) 480-14-14</a>
+          <button type="button" class="ds-garland-btn" id="dsGarlandBtn" aria-label="Вкл/выкл гирлянду">✨</button>
+        </div>
       </div>
+    </header>
+
+    <div class="ds-hero-body">
+      <h1 class="ds-h1">
+        Новогодние каникулы
+        <span>в «Дыхании Севера»</span>
+      </h1>
+      <p class="ds-hero-sub">
+        Настоящая северная этно-ферма в 10 минутах от Набережных Челнов: сибирские хаски, кормление северных оленей ягелем с рук и горячий чай в тёплом чуме.
+      </p>
+      <button type="button" class="ds-btn" data-open-booking>Забронировать дату</button>
       <div class="ds-hero-price">
-        <strong>1 200 ₽</strong> / дети до 6 лет бесплатно
+        <strong>1 200 ₽</strong> <span>/ дети до 6 лет бесплатно</span>
       </div>
     </div>
 
     <div class="ds-wrap">
       <div class="ds-hero-meta">
-        <div class="ds-meta-pill">📅 2–10 января 2027 года</div>
-        <div class="ds-meta-pill">🕒 Экскурсии каждый час · 10:00–17:00</div>
-        <div class="ds-meta-pill">📍 10 минут от Набережных Челнов</div>
+        <div class="ds-meta-pill">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+          <span>2–10 января 2027 года</span>
+        </div>
+        <div class="ds-meta-pill">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <span>Места ограничены · экскурсии каждый час</span>
+        </div>
+        <div class="ds-meta-pill">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-6-5.5-6-10a6 6 0 1 1 12 0c0 4.5-6 10-6 10z"/><circle cx="12" cy="11" r="2"/></svg>
+          <span>в 10 минутах от Челнов</span>
+        </div>
       </div>
+      <a href="#ds-animals" class="ds-scroll-down" aria-label="Листать ниже">↓</a>
     </div>
   </section>
 
-  <!-- GREEN RUNNING MARQUEE (EXACT ДС) -->
-  <div class="ds-marquee" aria-hidden="true">
-    <div class="ds-marquee-track">
-      <span>Новогодние каникулы 2–10 января на ферме «ДЫХАНИЕ СЕВЕРА» 🔥</span>
-      <span>Сибирские хаски, северные олени и тёплый чум ❄️</span>
-      <span>Экскурсии каждый час с 10:00 до 17:00 ✨</span>
-      <span>Дети до 6 лет — бесплатно 🎄</span>
-      <span>Новогодние каникулы 2–10 января на ферме «ДЫХАНИЕ СЕВЕРА» 🔥</span>
-      <span>Сибирские хаски, северные олени и тёплый чум ❄️</span>
-      <span>Экскурсии каждый час с 10:00 до 17:00 ✨</span>
-      <span>Дети до 6 лет — бесплатно 🎄</span>
-    </div>
-  </div>
-
-  <!-- 2. ANIMALS — POLAROIDS ON CLOTHESPINS OVER CRIMSON KNIT PATTERN -->
-  <section class="ds-sec ds-bg-knit" id="ds-animals" style="padding-bottom: 108px;">
+  <!-- 2. ANIMALS (10 REAL PHOTOS FROM HUSKY-OLENY.RU — 2×5 STAGGERED LIKE ФГ) -->
+  <section class="ds-sec ds-sec--light" id="ds-animals">
     <div class="ds-wrap">
       <div class="ds-head">
-        <div class="ds-eyebrow">пушистые хозяева фермы</div>
         <h2 class="ds-h2">Кто живёт на ферме</h2>
-        <p class="ds-sub">Все животные дружелюбные, ручные и привыкли к гостям. Специальный корм и ягель уже включены — можно гладить, кормить с рук и фотографироваться без ограничений.</p>
+        <p class="ds-sub">Специальный корм и ягель уже включены — всех животных можно гладить, кормить с рук и фотографировать без спешки.</p>
       </div>
 
-      <div class="ds-polaroids">
-        <div class="ds-polaroid" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/animal_husky.jpg" data-cap="Сибирские хаски — обожают обниматься и позировать на фото">
-          <div class="ds-polaroid-img"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/animal_husky.jpg" alt="Сибирские хаски" loading="lazy"></div>
-          <div class="ds-polaroid-cap">Сибирские хаски</div>
+      <div class="ds-animals-grid">
+        <div class="ds-animal-card" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/an_husky.jpg" data-cap="Сибирские хаски">
+          <div class="ds-animal-photo"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/an_husky.jpg" alt="Сибирские хаски" loading="lazy"></div>
+          <div class="ds-animal-name">Сибирские хаски</div>
         </div>
-        <div class="ds-polaroid" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/animal_reindeer.jpg" data-cap="Северные олени — едят ягель прямо с ладони">
-          <div class="ds-polaroid-img"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/animal_reindeer.jpg" alt="Северные олени" loading="lazy"></div>
-          <div class="ds-polaroid-cap">Северные олени</div>
+        <div class="ds-animal-card" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/an_reindeer.jpg" data-cap="Северные олени">
+          <div class="ds-animal-photo"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/an_reindeer.jpg" alt="Северные олени" loading="lazy"></div>
+          <div class="ds-animal-name">Северные олени</div>
         </div>
-        <div class="ds-polaroid" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/animal_spotted_deer.jpg" data-cap="Пятнистые олени и лани">
-          <div class="ds-polaroid-img"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/animal_spotted_deer.jpg" alt="Пятнистые олени" loading="lazy"></div>
-          <div class="ds-polaroid-cap">Пятнистые олени</div>
+        <div class="ds-animal-card" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/an_samoyed.jpg" data-cap="Самоеды">
+          <div class="ds-animal-photo"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/an_samoyed.jpg" alt="Самоеды" loading="lazy"></div>
+          <div class="ds-animal-name">Самоеды</div>
         </div>
-        <div class="ds-polaroid" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/animal_alpaca.jpg" data-cap="Пушистая альпака">
-          <div class="ds-polaroid-img"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/animal_alpaca.jpg" alt="Альпака" loading="lazy"></div>
-          <div class="ds-polaroid-cap">Альпака</div>
+        <div class="ds-animal-card" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/an_spotted.jpg" data-cap="Пятнистые олени">
+          <div class="ds-animal-photo"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/an_spotted.jpg" alt="Пятнистые олени" loading="lazy"></div>
+          <div class="ds-animal-name">Пятнистые олени</div>
         </div>
-        <div class="ds-polaroid" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/animal_pony.jpg" data-cap="Лошадка и пони">
-          <div class="ds-polaroid-img"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/animal_pony.jpg" alt="Лошадка" loading="lazy"></div>
-          <div class="ds-polaroid-cap">Лошадка</div>
+        <div class="ds-animal-card" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/an_raccoon.jpg" data-cap="Еноты">
+          <div class="ds-animal-photo"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/an_raccoon.jpg" alt="Еноты" loading="lazy"></div>
+          <div class="ds-animal-name">Еноты</div>
         </div>
-        <div class="ds-polaroid" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/animal_husky_pack.jpg" data-cap="Дружная стая ездовых хаски">
-          <div class="ds-polaroid-img"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/animal_husky_pack.jpg" alt="Стая хаски" loading="lazy"></div>
-          <div class="ds-polaroid-cap">Стая хаски</div>
+        <div class="ds-animal-card" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/an_goat.jpg" data-cap="Козочки">
+          <div class="ds-animal-photo"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/an_goat.jpg" alt="Козочки" loading="lazy"></div>
+          <div class="ds-animal-name">Козочки</div>
         </div>
-        <div class="ds-polaroid" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/animal_reindeer_pair.jpg" data-cap="Семейство северных оленей">
-          <div class="ds-polaroid-img"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/animal_reindeer_pair.jpg" alt="Семья оленей" loading="lazy"></div>
-          <div class="ds-polaroid-cap">Семья оленей</div>
+        <div class="ds-animal-card" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/an_sheep.jpg" data-cap="Барашки">
+          <div class="ds-animal-photo"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/an_sheep.jpg" alt="Барашки" loading="lazy"></div>
+          <div class="ds-animal-name">Барашки</div>
         </div>
-        <div class="ds-polaroid" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/animal_husky_cuddle.jpg" data-cap="Ласковые хаски для обнимашек с детьми">
-          <div class="ds-polaroid-img"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/animal_husky_cuddle.jpg" alt="Хаски-обнимашки" loading="lazy"></div>
-          <div class="ds-polaroid-cap">Хаски-обнимашки</div>
+        <div class="ds-animal-card" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/an_pony.jpg" data-cap="Лошадка и пони">
+          <div class="ds-animal-photo"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/an_pony.jpg" alt="Лошадка" loading="lazy"></div>
+          <div class="ds-animal-name">Лошадка</div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PINE-TREE DIVIDER INTO SPRUCE GREEN -->
-  <div class="ds-trees-edge" aria-hidden="true"></div>
-
-  <!-- 3. HOW THE DAY GOES (SPRUCE GREEN + DASHED WHITE CARDS) -->
-  <section class="ds-sec ds-bg-spruce" id="ds-program">
-    <div class="ds-wrap">
-      <div class="ds-head">
-        <div class="ds-eyebrow">в планах незабываемые эмоции</div>
-        <h2 class="ds-h2">Как проходит день на ферме</h2>
-        <p class="ds-sub">Собирать группу не нужно — приезжайте вдвоём, с детьми или компанией. Продолжительность прогулки 1,5–2 часа.</p>
-      </div>
-
-      <div class="ds-steps-grid">
-        <div class="ds-step-card ds-card-dashed">
-          <div class="ds-step-photo-wrap">
-            <div class="ds-step-photo"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/step1_tour.jpg" alt="Экскурсия каждый час" loading="lazy"></div>
-            <div class="ds-step-num">1</div>
-          </div>
-          <div class="ds-step-title">Экскурсия каждый час</div>
-          <p class="ds-step-desc">Экскурсовод знакомит с бытом северных народов и рассказывает удивительные факты о хаски и оленях.</p>
+        <div class="ds-animal-card" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/an_alpaca.jpg" data-cap="Альпака">
+          <div class="ds-animal-photo"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/an_alpaca.jpg" alt="Альпака" loading="lazy"></div>
+          <div class="ds-animal-name">Альпака</div>
         </div>
-
-        <div class="ds-step-card ds-card-dashed">
-          <div class="ds-step-photo-wrap">
-            <div class="ds-step-photo"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/step2_feed.jpg" alt="Кормление с рук" loading="lazy"></div>
-            <div class="ds-step-num">2</div>
-          </div>
-          <div class="ds-step-title">Кормление с рук</div>
-          <p class="ds-step-desc">Угощаете северных оленей настоящим ягелем, обнимаете хаски и делаете живые зимние кадры без спешки.</p>
-        </div>
-
-        <div class="ds-step-card ds-card-dashed">
-          <div class="ds-step-photo-wrap">
-            <div class="ds-step-photo"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/step3_tea.jpg" alt="Тёплый чум с чаем" loading="lazy"></div>
-            <div class="ds-step-num">3</div>
-          </div>
-          <div class="ds-step-title">Тёплый чум с чаем</div>
-          <p class="ds-step-desc">Согреваетесь в отапливаемом чуме ароматным северным травяным чаем — особенно уютно после мороза.</p>
-        </div>
-
-        <div class="ds-step-card ds-card-dashed">
-          <div class="ds-step-photo-wrap">
-            <div class="ds-step-photo"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/step4_banana.jpg" alt="Новогодняя атмосфера" loading="lazy"></div>
-            <div class="ds-step-num">4</div>
-          </div>
-          <div class="ds-step-title">Новогодняя атмосфера</div>
-          <p class="ds-step-desc">Зимние развлечения, праздничные фотозоны, сувенирная лавка и море эмоций для детей и взрослых.</p>
-        </div>
-      </div>
-
-      <div class="ds-schedule">
-        <div class="ds-schedule-title">Начало экскурсий с 2 по 10 января — выберите удобный час:</div>
-        <div class="ds-times">
-          <button type="button" class="ds-time-chip" data-open-booking="10:00">10:00</button>
-          <button type="button" class="ds-time-chip" data-open-booking="11:00">11:00</button>
-          <button type="button" class="ds-time-chip" data-open-booking="12:00">12:00</button>
-          <button type="button" class="ds-time-chip" data-open-booking="13:00">13:00</button>
-          <button type="button" class="ds-time-chip" data-open-booking="14:00">14:00</button>
-          <button type="button" class="ds-time-chip" data-open-booking="15:00">15:00</button>
-          <button type="button" class="ds-time-chip" data-open-booking="16:00">16:00</button>
-          <button type="button" class="ds-time-chip" data-open-booking="17:00">17:00</button>
+        <div class="ds-animal-card" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/an_rabbit.jpg" data-cap="Пушистые кролики">
+          <div class="ds-animal-photo"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/an_rabbit.jpg" alt="Пушистые кролики" loading="lazy"></div>
+          <div class="ds-animal-name">Пушистые кролики</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 4. PRICING & BENEFITS (CRIMSON KNIT + DASHED WHITE CARDS LIKE ДС) -->
-  <section class="ds-sec ds-bg-knit" id="ds-prices" style="padding-bottom: 108px;">
+  <!-- 3. HOW THE DAY GOES (DARK ETHNO ISLAND — EXACT ФГ STRUCTURE) -->
+  <section class="ds-sec ds-sec--light" id="ds-program" style="padding-top: 10px;">
     <div class="ds-wrap">
-      <div class="ds-head" style="margin-bottom: 26px;">
+      <div class="ds-island">
+        <div class="ds-head" style="margin-bottom: 34px;">
+          <h2 class="ds-h2">Как проходит день на ферме</h2>
+        </div>
+
+        <div class="ds-steps-grid">
+          <div class="ds-step-card">
+            <div class="ds-step-photo-wrap">
+              <div class="ds-step-photo"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/step1_tour.jpg" alt="Экскурсия каждый час" loading="lazy"></div>
+              <div class="ds-step-num">1</div>
+            </div>
+            <div class="ds-step-title">Экскурсия каждый час</div>
+            <p class="ds-step-desc">Экскурсовод в национальном костюме знакомит с бытом северных народов, хаски и оленями.</p>
+          </div>
+
+          <div class="ds-step-card">
+            <div class="ds-step-photo-wrap">
+              <div class="ds-step-photo"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/step2_feed.jpg" alt="Кормление с рук" loading="lazy"></div>
+              <div class="ds-step-num">2</div>
+            </div>
+            <div class="ds-step-title">Кормление с рук</div>
+            <p class="ds-step-desc">Угощаете северных оленей настоящим ягелем прямо с ладони и обнимаетесь с дружелюбными хаски.</p>
+          </div>
+
+          <div class="ds-step-card">
+            <div class="ds-step-photo-wrap">
+              <div class="ds-step-photo"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/step3_chum.jpg" alt="Тёплый чум с чаем" loading="lazy"></div>
+              <div class="ds-step-num">3</div>
+            </div>
+            <div class="ds-step-title">Тёплая зона с чаем</div>
+            <p class="ds-step-desc">Заходите согреться в отапливаемый купол и чум с ароматным северным чаем после зимней прогулки.</p>
+          </div>
+
+          <div class="ds-step-card">
+            <div class="ds-step-photo-wrap">
+              <div class="ds-step-photo"><img src="https://profootball1987-hub.github.io/fg-videos/ds-img/step4_winter.jpg" alt="Зимние впечатления" loading="lazy"></div>
+              <div class="ds-step-num">4</div>
+            </div>
+            <div class="ds-step-title">Новогодняя атмосфера</div>
+            <p class="ds-step-desc">Снежные прогулки, зимние катания, уютные фотозоны и живые эмоции на свежем воздухе.</p>
+          </div>
+        </div>
+
+        <div class="ds-schedule">
+          <div class="ds-schedule-title">Начало экскурсий с 2 по 10 января</div>
+          <div class="ds-times">
+            <button type="button" class="ds-time-chip" data-open-booking="10:00">10:00</button>
+            <button type="button" class="ds-time-chip" data-open-booking="11:00">11:00</button>
+            <button type="button" class="ds-time-chip" data-open-booking="12:00">12:00</button>
+            <button type="button" class="ds-time-chip" data-open-booking="13:00">13:00</button>
+            <button type="button" class="ds-time-chip" data-open-booking="14:00">14:00</button>
+            <button type="button" class="ds-time-chip" data-open-booking="15:00">15:00</button>
+            <button type="button" class="ds-time-chip" data-open-booking="16:00">16:00</button>
+            <button type="button" class="ds-time-chip" data-open-booking="17:00">17:00</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PRICING & BENEFITS (EXACT ФГ HORIZONTAL BARS) -->
+  <section class="ds-sec ds-sec--light" id="ds-prices">
+    <div class="ds-wrap">
+      <div class="ds-head" style="margin-bottom: 24px;">
         <h2 class="ds-h2">Сколько стоит и что входит</h2>
-        <p class="ds-sub">Никаких скрытых доплат — корм, экскурсия и горячий чай уже в билете</p>
       </div>
 
       <div class="ds-tabs" role="tablist">
@@ -1188,75 +798,55 @@
       </div>
 
       <div class="ds-tab-panel is-active" data-panel="tickets">
-        <div class="ds-price-grid">
-          <div class="ds-price-card ds-card-dashed">
-            <div>
-              <h3>Входной билет</h3>
-              <ul class="ds-check-list">
-                <li>Часовая экскурсия со специалистом</li>
-                <li>Общение и обнимашки с сибирскими хаски</li>
-                <li>Кормление северных оленей ягелем с рук</li>
-                <li>Согревающий северный чай в тёплом чуме</li>
-                <li>Доступ ко всем зимним фотозонам и парковке</li>
-              </ul>
-            </div>
-            <div>
-              <div class="ds-price-num">1 200 ₽ / чел</div>
-              <button type="button" class="ds-btn ds-btn--red" style="width:100%;" data-open-booking>Забронировать</button>
-            </div>
+        <div class="ds-price-bar ds-price-bar--main">
+          <div>
+            <div class="ds-price-label">Входной билет</div>
+            <div class="ds-price-hint">Экскурсия со специалистом, ягель для оленей, общение с хаски и горячий чай</div>
           </div>
-
-          <div class="ds-price-card ds-card-dashed">
-            <span class="ds-hit-badge">Для малышей</span>
-            <div>
-              <h3>Дети до 6 лет включительно</h3>
-              <ul class="ds-check-list">
-                <li>Вход на всю территорию фермы бесплатно</li>
-                <li>Участие в экскурсии вместе с родителями</li>
-                <li>Общение с хаски и кормление оленей</li>
-                <li>Горячий чай в тёплом чуме после прогулки</li>
-                <li>Оплата взрослых билетов возможна на месте</li>
-              </ul>
-            </div>
-            <div>
-              <div class="ds-price-num" style="color:#2D6708;">Бесплатно</div>
-              <button type="button" class="ds-btn ds-btn--green" style="width:100%;" data-open-booking>Забронировать дату</button>
-            </div>
-          </div>
+          <div class="ds-price-pill">1 200 руб.</div>
         </div>
+        <div class="ds-price-bar ds-price-bar--sub">
+          <div>
+            <div class="ds-price-label">Дети до 6 лет включительно</div>
+            <div class="ds-price-hint">В сопровождении взрослого по входному билету</div>
+          </div>
+          <div class="ds-price-pill">бесплатно</div>
+        </div>
+        <p class="ds-price-note">
+          * Билет включает доступ ко всем зонам фермы, программу со специалистом, кормление северных оленей и согревающий чай в тёплом чуме.
+        </p>
       </div>
 
       <div class="ds-tab-panel" data-panel="benefits">
-        <div class="ds-benefit-list">
-          <div class="ds-benefit-row ds-card-dashed">
-            <div><strong style="color:#09355D;">Дети с инвалидностью и гости на колясках</strong><div style="font-size:13px;color:rgba(26,36,45,0.7);margin-top:3px;">При предъявлении подтверждающего документа</div></div>
-            <span class="ds-benefit-pill">Бесплатно</span>
-          </div>
-          <div class="ds-benefit-row ds-card-dashed">
-            <div><strong style="color:#09355D;">Семьи погибших участников СВО</strong><div style="font-size:13px;color:rgba(26,36,45,0.7);margin-top:3px;">При предъявлении подтверждающего документа</div></div>
-            <span class="ds-benefit-pill">Бесплатно</span>
-          </div>
-          <div class="ds-benefit-row ds-card-dashed">
-            <div><strong style="color:#09355D;">Многодетные семьи</strong><div style="font-size:13px;color:rgba(26,36,45,0.7);margin-top:3px;">Специальные условия на семейное посещение — уточните при записи</div></div>
-            <span class="ds-benefit-pill">Скидка</span>
-          </div>
-          <div class="ds-benefit-row ds-card-dashed">
-            <div><strong style="color:#09355D;">Организованные социальные группы</strong><div style="font-size:13px;color:rgba(26,36,45,0.7);margin-top:3px;">По предварительному согласованию в MAX или по телефону</div></div>
-            <span class="ds-benefit-pill">По заявке</span>
-          </div>
+        <div class="ds-price-bar ds-price-bar--sub">
+          <div><div class="ds-price-label">Дети с инвалидностью и гости на колясках</div><div class="ds-price-hint">При предъявлении подтверждающего документа</div></div>
+          <div class="ds-price-pill">бесплатно</div>
         </div>
+        <div class="ds-price-bar ds-price-bar--sub">
+          <div><div class="ds-price-label">Семьи погибших участников СВО</div><div class="ds-price-hint">При предъявлении подтверждающего документа</div></div>
+          <div class="ds-price-pill">бесплатно</div>
+        </div>
+        <div class="ds-price-bar ds-price-bar--sub">
+          <div><div class="ds-price-label">Многодетные семьи</div><div class="ds-price-hint">Специальные условия на семейное посещение — уточните при записи</div></div>
+          <div class="ds-price-pill">скидка</div>
+        </div>
+        <div class="ds-price-bar ds-price-bar--sub">
+          <div><div class="ds-price-label">Организованные социальные группы</div><div class="ds-price-hint">По предварительному согласованию в MAX или по телефону</div></div>
+          <div class="ds-price-pill">по заявке</div>
+        </div>
+      </div>
+
+      <div class="ds-cta-center">
+        <button type="button" class="ds-btn" data-open-booking>Забронировать дату</button>
       </div>
     </div>
   </section>
 
-  <!-- PINE-TREE DIVIDER INTO SPRUCE GREEN -->
-  <div class="ds-trees-edge" aria-hidden="true"></div>
-
-  <!-- 5. REVIEWS & 6. FAMILY BENTO GALLERY (SPRUCE GREEN) -->
-  <section class="ds-sec ds-bg-spruce" id="ds-reviews">
+  <!-- 5. REVIEWS -->
+  <section class="ds-sec ds-sec--light" id="ds-reviews" style="padding-top: 20px;">
     <div class="ds-wrap">
       <div class="ds-head">
-        <h2 class="ds-h2">Спасибо за ваши отзывы</h2>
+        <h2 class="ds-h2">Что говорят родители</h2>
         <p class="ds-sub">Реальные впечатления семей из Набережных Челнов, Елабуги и Нижнекамска</p>
         <div class="ds-rating-pill">
           <span class="ds-stars">★★★★★</span>
@@ -1264,8 +854,8 @@
         </div>
       </div>
 
-      <div class="ds-reviews-grid">
-        <article class="ds-review-card ds-card-dashed">
+      <div class="ds-reviews-track">
+        <article class="ds-review-card">
           <div>
             <div class="ds-rev-top">
               <div class="ds-rev-ava">АГ</div>
@@ -1277,7 +867,7 @@
           <div class="ds-rev-src">Яндекс Карты</div>
         </article>
 
-        <article class="ds-review-card ds-card-dashed">
+        <article class="ds-review-card">
           <div>
             <div class="ds-rev-top">
               <div class="ds-rev-ava">ДМ</div>
@@ -1289,7 +879,7 @@
           <div class="ds-rev-src">2ГИС</div>
         </article>
 
-        <article class="ds-review-card ds-card-dashed">
+        <article class="ds-review-card">
           <div>
             <div class="ds-rev-top">
               <div class="ds-rev-ava">ЕС</div>
@@ -1301,7 +891,7 @@
           <div class="ds-rev-src">Яндекс Карты</div>
         </article>
 
-        <article class="ds-review-card ds-card-dashed">
+        <article class="ds-review-card">
           <div>
             <div class="ds-rev-top">
               <div class="ds-rev-ava">РК</div>
@@ -1313,83 +903,86 @@
           <div class="ds-rev-src">2ГИС</div>
         </article>
       </div>
+    </div>
+  </section>
 
-      <!-- Family Bento Gallery -->
-      <div class="ds-head" style="margin-top: 72px;">
+  <!-- 6. FAMILY BENTO GALLERY (100% REAL WINTER DS PHOTOS) -->
+  <section class="ds-sec ds-sec--light" style="padding-top: 20px;">
+    <div class="ds-wrap">
+      <div class="ds-head">
         <h2 class="ds-h2">Приезжают всей семьёй</h2>
-        <p class="ds-sub">Живые эмоции на свежем воздухе, которые дети вспоминают всю зиму</p>
+        <p class="ds-sub">Настоящие зимние кадры с фермы «Дыхание Севера»</p>
       </div>
 
       <div class="ds-bento-top">
-        <div class="ds-bento-item" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/fam1_santa.jpg" data-cap="Праздничная атмосфера на ферме «Дыхание Севера»">
-          <img src="https://profootball1987-hub.github.io/fg-videos/ds-img/fam1_santa.jpg" alt="Праздник на ферме" loading="lazy">
+        <div class="ds-bento-item" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/fam1_huskies.jpg" data-cap="Прогулка с хаски на ферме «Дыхание Севера»">
+          <img src="https://profootball1987-hub.github.io/fg-videos/ds-img/fam1_huskies.jpg" alt="Дети с хаски зимой" loading="lazy">
         </div>
-        <div class="ds-bento-item" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/fam2_banana.jpg" data-cap="Зимние катания с хаски">
-          <img src="https://profootball1987-hub.github.io/fg-videos/ds-img/fam2_banana.jpg" alt="Зимние катания" loading="lazy">
+        <div class="ds-bento-item" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/fam2_cuddle.jpg" data-cap="Пушистые сибирские хаски">
+          <img src="https://profootball1987-hub.github.io/fg-videos/ds-img/fam2_cuddle.jpg" alt="Сибирские хаски" loading="lazy">
         </div>
       </div>
 
       <div class="ds-bento-bot">
-        <div class="ds-bento-item" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/fam3_husky.jpg" data-cap="Объятия с сибирскими хаски">
-          <img src="https://profootball1987-hub.github.io/fg-videos/ds-img/fam3_husky.jpg" alt="Объятия с хаски" loading="lazy">
+        <div class="ds-bento-item" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/fam3_kids.jpg" data-cap="Обнимашки с хаски в зимнем лесу">
+          <img src="https://profootball1987-hub.github.io/fg-videos/ds-img/fam3_kids.jpg" alt="Обнимашки с хаски" loading="lazy">
         </div>
-        <div class="ds-bento-item" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/fam4_run.jpg" data-cap="Прогулки по заснеженной территории">
-          <img src="https://profootball1987-hub.github.io/fg-videos/ds-img/fam4_run.jpg" alt="Зимняя прогулка" loading="lazy">
+        <div class="ds-bento-item" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/fam4_holiday.jpg" data-cap="Новогодний праздник на ферме">
+          <img src="https://profootball1987-hub.github.io/fg-videos/ds-img/fam4_holiday.jpg" alt="Праздник на ферме" loading="lazy">
         </div>
-        <div class="ds-bento-item" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/fam5_tea.jpg" data-cap="Горячий северный чай после прогулки">
-          <img src="https://profootball1987-hub.github.io/fg-videos/ds-img/fam5_tea.jpg" alt="Чай в чуме" loading="lazy">
+        <div class="ds-bento-item" data-lightbox="https://profootball1987-hub.github.io/fg-videos/ds-img/fam5_reindeer.jpg" data-cap="Северные олени на зимней прогулке">
+          <img src="https://profootball1987-hub.github.io/fg-videos/ds-img/fam5_reindeer.jpg" alt="Северные олени зимой" loading="lazy">
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 7. RULES (CRIMSON KNIT) -->
-  <section class="ds-sec ds-bg-knit" style="padding-bottom: 108px;">
+  <!-- 7. RULES (DARK ETHNO ISLAND — EXACT ФГ STRUCTURE) -->
+  <section class="ds-sec ds-sec--light" style="padding-top: 10px;">
     <div class="ds-wrap">
-      <div class="ds-head">
-        <div class="ds-eyebrow">с заботой о вас и животных</div>
-        <h2 class="ds-h2">Правила посещения</h2>
-      </div>
-
-      <div class="ds-rules-grid">
-        <div class="ds-rule-card ds-card-dashed">
-          <div class="ds-rule-badge ds-rule-badge--ok">💚 Так можно</div>
-          <ul class="ds-rule-list">
-            <li><span>✓</span><span>Гладить хаски и кормить оленей выданным ягелем и кормом с открытой ладони</span></li>
-            <li><span>✓</span><span>Фотографировать и снимать видео (просим отключать вспышку рядом с животными)</span></li>
-            <li><span>✓</span><span>Одеваться по погоде в удобную тёплую обувь и приходить всей семьёй</span></li>
-            <li><span>✓</span><span>Заходить погреться в тёплый чум с чаем в любой момент прогулки</span></li>
-          </ul>
+      <div class="ds-island">
+        <div class="ds-head" style="margin-bottom: 34px;">
+          <div class="ds-eyebrow">простые, но такие важные</div>
+          <h2 class="ds-h2">Правила посещения</h2>
         </div>
 
-        <div class="ds-rule-card ds-card-dashed">
-          <div class="ds-rule-badge ds-rule-badge--no">❤️‍🩹 Так нельзя</div>
-          <ul class="ds-rule-list">
-            <li><span>✕</span><span><strong>Приносить свою еду для животных</strong> (хлеб, сладости, овощи) — у оленей и хаски строгий рацион</span></li>
-            <li><span>✕</span><span>Приезжать со своими домашними питомцами</span></li>
-            <li><span>✕</span><span>Пугать животных, бегать за ними, шуметь и тянуть за рога или шерсть</span></li>
-            <li><span>✕</span><span>Оставлять маленьких детей без присмотра рядом с вольерами</span></li>
-            <li><span>✕</span><span>Курить и употреблять алкоголь на территории фермы</span></li>
-          </ul>
+        <div class="ds-rules-grid">
+          <div class="ds-rule-card">
+            <div class="ds-rule-badge ds-rule-badge--ok">💚 Так можно:</div>
+            <ul class="ds-rule-list">
+              <li><span>✓</span><span>Гладить хаски и кормить оленей выданным ягелем и кормом с открытой ладони</span></li>
+              <li><span>✓</span><span>Фотографировать и снимать видео (просим отключать вспышку рядом с животными)</span></li>
+              <li><span>✓</span><span>Одеваться по погоде в удобную тёплую обувь и приходить всей семьёй</span></li>
+              <li><span>✓</span><span>Заходить погреться в тёплый чум с чаем в любой момент прогулки</span></li>
+            </ul>
+          </div>
+
+          <div class="ds-rule-card">
+            <div class="ds-rule-badge ds-rule-badge--no">❤️‍🩹 Так нельзя:</div>
+            <ul class="ds-rule-list">
+              <li><span>✕</span><span><strong>Приносить свою еду для животных</strong> (хлеб, сладости, овощи) — у оленей и хаски строгий рацион, чужой корм опасен для их здоровья</span></li>
+              <li><span>✕</span><span>Приезжать со своими домашними питомцами</span></li>
+              <li><span>✕</span><span>Пугать животных, бегать за ними, шуметь и тянуть за рога или шерсть</span></li>
+              <li><span>✕</span><span>Оставлять маленьких детей без присмотра рядом с вольерами</span></li>
+              <li><span>✕</span><span>Курить и употреблять алкоголь на территории фермы</span></li>
+            </ul>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- PINE-TREE DIVIDER INTO SPRUCE GREEN -->
-  <div class="ds-trees-edge" aria-hidden="true"></div>
-
-  <!-- 8. FAQ (SPRUCE GREEN — EXACT ДС ACCORDION) -->
-  <section class="ds-sec ds-bg-spruce" id="ds-faq" style="padding-bottom: 108px;">
+  <!-- 8. FAQ (EXACT ФГ ACCORDION) -->
+  <section class="ds-sec ds-sec--light" id="ds-faq">
     <div class="ds-wrap">
       <div class="ds-head">
         <h2 class="ds-h2">Частые вопросы</h2>
-        <p class="ds-sub">Всё, что обычно спрашивают перед поездкой на ферму</p>
+        <p class="ds-sub">Собрали всё, что обычно спрашивают перед поездкой на ферму</p>
       </div>
 
       <div class="ds-faq-list">
         <div class="ds-faq-item is-open">
-          <button type="button" class="ds-faq-q"><span>Нужно ли записываться заранее?</span><span class="ds-faq-plus">+</span></button>
+          <button type="button" class="ds-faq-q"><span>Нужно ли записываться заранее или можно приехать без записи?</span><span class="ds-faq-plus">+</span></button>
           <div class="ds-faq-a" style="max-height:220px;"><div class="ds-faq-a-inner">На новогодние каникулы 2–10 января лучше забронировать удобный час заранее через MAX или по телефону — так мы гарантируем место в экскурсии и отсутствие очередей.</div></div>
         </div>
         <div class="ds-faq-item">
@@ -1397,16 +990,16 @@
           <div class="ds-faq-a"><div class="ds-faq-a-inner">Собирать группу не нужно! Приезжайте от 1 человека, вдвоём или всей семьёй — экскурсии проходят каждый час с 10:00 до 17:00.</div></div>
         </div>
         <div class="ds-faq-item">
-          <button type="button" class="ds-faq-q"><span>Доплаты на месте</span><span class="ds-faq-plus">+</span></button>
-          <div class="ds-faq-a"><div class="ds-faq-a-inner">В стоимость билета уже включено всё необходимое: экскурсия, ягель и горячий чай. На территории есть уютная сувенирная лавка — по желанию можно взять памятный сувенир.</div></div>
-        </div>
-        <div class="ds-faq-item">
           <button type="button" class="ds-faq-q"><span>Не замёрзнем ли мы с маленькими детьми?</span><span class="ds-faq-plus">+</span></button>
-          <div class="ds-faq-a"><div class="ds-faq-a-inner">На территории работает тёплый отапливаемый чум с горячим северным чаем и тёплые санузлы. В любой момент можно зайти и согреться.</div></div>
+          <div class="ds-faq-a"><div class="ds-faq-a-inner">На территории работает тёплый отапливаемый чум и купольный зал с горячим северным чаем, а также тёплые санузлы. В любой момент можно зайти и согреться.</div></div>
         </div>
         <div class="ds-faq-item">
-          <button type="button" class="ds-faq-q"><span>Парковка и как доехать</span><span class="ds-faq-plus">+</span></button>
-          <div class="ds-faq-a"><div class="ds-faq-a-inner">Прямо у входа есть бесплатная парковка. Мы находимся в с. Мальцево, ул. Есенина, 11 — 10–15 минут на машине от Набережных Челнов, дорога чистится.</div></div>
+          <button type="button" class="ds-faq-q"><span>Сколько времени занимает посещение?</span><span class="ds-faq-plus">+</span></button>
+          <div class="ds-faq-a"><div class="ds-faq-a-inner">В среднем гости проводят на ферме 1,5–2 часа: часовая экскурсия с кормлением животных + свободное время для фото, обнимашек с хаски и чаепития.</div></div>
+        </div>
+        <div class="ds-faq-item">
+          <button type="button" class="ds-faq-q"><span>Есть ли парковка и как доехать на машине?</span><span class="ds-faq-plus">+</span></button>
+          <div class="ds-faq-a"><div class="ds-faq-a-inner">Да, прямо у входа есть бесплатная парковка. Мы находимся в с. Мальцево, ул. Есенина, 11 — 10–15 минут от Набережных Челнов, дорога чистится.</div></div>
         </div>
         <div class="ds-faq-item">
           <button type="button" class="ds-faq-q"><span>Нужно ли брать корм для оленей с собой?</span><span class="ds-faq-plus">+</span></button>
@@ -1414,36 +1007,33 @@
         </div>
       </div>
 
-      <div style="text-align:center;margin-top:34px;">
-        <button type="button" class="ds-btn ds-btn--red" data-open-booking>✓ Забронировать дату</button>
+      <div class="ds-cta-center">
+        <button type="button" class="ds-btn" data-open-booking>Забронировать дату</button>
       </div>
     </div>
   </section>
 
-  <!-- PINE-TREE DIVIDER INTO DEEP ARCTIC NAVY -->
-  <div class="ds-trees-edge ds-trees-edge--navy" aria-hidden="true"></div>
-
-  <!-- 9. CONTACTS, MAP & PRE-FOOTER BANNER (DEEP ARCTIC NAVY) -->
-  <section class="ds-sec ds-bg-navy" id="ds-contacts">
+  <!-- 9. CONTACTS, MAP & PRE-FOOTER BANNER (DARK NORTHERN SLATE) -->
+  <section class="ds-sec ds-sec--dark" id="ds-contacts">
     <div class="ds-wrap">
       <div class="ds-head">
         <h2 class="ds-h2">Как добраться</h2>
-        <p class="ds-sub">Совсем близко к городу — 10 минут на машине от Набережных Челнов, удобно ехать и из Елабуги</p>
+        <p class="ds-sub">Совсем близко к городу — 10 минут на машине от Набережных Челнов</p>
       </div>
 
       <div class="ds-contacts-grid">
         <div class="ds-contact-cards">
-          <div class="ds-contact-card ds-card-dashed">
-            <div class="ds-contact-ico">📍</div>
+          <div class="ds-contact-card">
+            <div class="ds-contact-ico ds-contact-ico--pin">📍</div>
             <div>
               <div class="ds-contact-lbl">Адрес</div>
               <div class="ds-contact-val">с. Мальцево, ул. Есенина, 11</div>
-              <div class="ds-contact-sub">Елабужский район, 10 мин от Набережных Челнов · бесплатная парковка</div>
+              <div class="ds-contact-sub">10 минут от Набережных Челнов · бесплатная парковка у входа</div>
             </div>
           </div>
 
-          <div class="ds-contact-card ds-card-dashed">
-            <div class="ds-contact-ico">📞</div>
+          <div class="ds-contact-card">
+            <div class="ds-contact-ico ds-contact-ico--tel">📞</div>
             <div>
               <div class="ds-contact-lbl">Телефон и запись</div>
               <div class="ds-contact-val"><a href="tel:+79274801414">+7 (927) 480-14-14</a></div>
@@ -1451,11 +1041,11 @@
             </div>
           </div>
 
-          <div class="ds-contact-card ds-card-dashed">
-            <div class="ds-contact-ico">🕒</div>
+          <div class="ds-contact-card">
+            <div class="ds-contact-ico ds-contact-ico--time">🕒</div>
             <div>
-              <div class="ds-contact-lbl">Режим работы на каникулах</div>
-              <div class="ds-contact-val">2–10 января · с 10:00 до 18:00</div>
+              <div class="ds-contact-lbl">Режим работы</div>
+              <div class="ds-contact-val">2–10 января · 10:00–18:00</div>
               <div class="ds-contact-sub">Начало экскурсий каждый час, последняя экскурсия в 17:00</div>
             </div>
           </div>
@@ -1471,24 +1061,25 @@
       </div>
 
       <div class="ds-socials">
+        <span class="ds-socials-lbl">Мы в социальных сетях:</span>
         <a class="ds-soc-btn" href="https://max.ru/u/f9LHodD0cOLy9VGN4QeD5YTM-zEc-Z68cEBIY90TS70JG54e17STF7MqOcs" target="_blank" rel="noopener">MAX</a>
         <a class="ds-soc-btn" href="https://vk.com/husky_oleny" target="_blank" rel="noopener">ВКонтакте</a>
         <a class="ds-soc-btn" href="https://t.me/huskyoleny" target="_blank" rel="noopener">Telegram</a>
         <a class="ds-soc-btn" href="https://www.instagram.com/husky_oleny" target="_blank" rel="noopener">Instagram*</a>
       </div>
 
-      <!-- Pre-Footer CTA Banner (Crimson Knit) -->
-      <div class="ds-banner ds-bg-knit">
+      <!-- Pre-Footer CTA Banner -->
+      <div class="ds-banner">
         <div>
-          <h3>Проведите каникулы на ферме «Дыхание Севера»</h3>
-          <p>2–10 января, каждый день. Выберите удобный час и приезжайте всей семьёй.</p>
+          <h3>Проведите каникулы в «Дыхании Севера»</h3>
+          <p>2–10 января, каждый день. Выберите время и приезжайте всей семьёй.</p>
         </div>
-        <button type="button" class="ds-btn ds-btn--green" data-open-booking>✓ Забронировать</button>
+        <button type="button" class="ds-btn ds-btn--cream" data-open-booking>Забронировать</button>
       </div>
     </div>
   </section>
 
-  <!-- FOOTER -->
+  <!-- 10. FOOTER -->
   <footer class="ds-footer">
     <div class="ds-wrap">
       <div class="ds-footer-grid">
@@ -1513,7 +1104,7 @@
           <div class="ds-footer-legal">
             ИП Ульянченко Юлия Викторовна<br>
             Телефон: <a href="tel:+79274801414" style="color:#fff;">+7 (927) 480-14-14</a><br>
-            <a href="https://www.husky-oleny.ru/privacy" target="_blank" rel="noopener" style="color:#AEE6FF;text-decoration:underline;">Политика конфиденциальности</a><br>
+            <a href="https://www.husky-oleny.ru/privacy" target="_blank" rel="noopener" style="color:#FFE39B;text-decoration:underline;">Политика конфиденциальности</a><br>
             *Instagram принадлежит компании Meta, признанной экстремистской и запрещённой в РФ.
           </div>
         </div>
@@ -1527,11 +1118,11 @@
     <span>💬 Записаться в MAX</span>
   </a>
 
-  <!-- BOOKING MODAL (EXACT ДС «ЗАБРОНИРУЙТЕ СКАЗКУ» STYLE) -->
+  <!-- BOOKING MODAL -->
   <div class="ds-modal-backdrop" id="dsBookingModal" role="dialog" aria-modal="true" aria-labelledby="dsBookTitle">
-    <div class="ds-modal ds-card-dashed">
+    <div class="ds-modal">
       <button type="button" class="ds-modal-close" id="dsBookClose" aria-label="Закрыть">×</button>
-      <h3 id="dsBookTitle">Забронируйте сказку</h3>
+      <h3 id="dsBookTitle">Запись на каникулы 2–10 января</h3>
       <p>Выберите удобную дату и час — откроется чат в MAX для быстрой записи без предоплаты.</p>
       <div class="ds-field">
         <label for="dsDate">Дата посещения</label>
@@ -1552,9 +1143,9 @@
         <label for="dsGuests">Сколько гостей</label>
         <input id="dsGuests" type="text" placeholder="Например: 2 взрослых и ребёнок 5 лет">
       </div>
-      <a href="https://max.ru/u/f9LHodD0cOLy9VGN4QeD5YTM-zEc-Z68cEBIY90TS70JG54e17STF7MqOcs" target="_blank" rel="noopener" class="ds-btn ds-btn--red" style="width:100%;">Записаться в MAX</a>
-      <div style="text-align:center;margin-top:12px;font-size:12.5px;color:rgba(26,36,45,0.65);">
-        Или позвоните: <a href="tel:+79274801414" style="font-weight:700;color:#09355D;">+7 (927) 480-14-14</a>
+      <a href="https://max.ru/u/f9LHodD0cOLy9VGN4QeD5YTM-zEc-Z68cEBIY90TS70JG54e17STF7MqOcs" target="_blank" rel="noopener" class="ds-btn" style="width:100%;">Перейти в MAX для записи</a>
+      <div style="text-align:center;margin-top:12px;font-size:13px;color:rgba(27,45,58,0.65);">
+        Или позвоните: <a href="tel:+79274801414" style="font-weight:700;color:#1D3749;">+7 (927) 480-14-14</a>
       </div>
     </div>
   </div>
@@ -1587,6 +1178,12 @@
       f.style.animationDelay = (-Math.random()*10) + 's';
       snow.appendChild(f);
     }
+  }
+
+  var garland = root.querySelector('#dsGarland');
+  var gBtn = root.querySelector('#dsGarlandBtn');
+  if(garland && gBtn){
+    gBtn.addEventListener('click', function(){ garland.classList.toggle('is-off'); });
   }
 
   var tabs = root.querySelectorAll('.ds-tab-btn');
