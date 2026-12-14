@@ -333,6 +333,50 @@
   line-height: 1.08;
 }
 
+/* ================= 2.5 LIVE VIDEOS (4×2 DESKTOP, SWIPE SLIDER MOBILE — LIKE ФГ) ================= */
+#ds-holidays .ds-vid-bar { display: none; }
+#ds-holidays .ds-vid-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+#ds-holidays .ds-vid-card {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 9 / 15;
+  background: #142836;
+  cursor: pointer;
+}
+#ds-holidays .ds-vid-card video {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+}
+#ds-holidays .ds-vid-card::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, transparent 58%, rgba(12, 26, 36, 0.78) 100%);
+  pointer-events: none;
+}
+#ds-holidays .ds-vid-sound {
+  position: absolute; right: 14px; top: 14px; z-index: 3;
+  width: 36px; height: 36px; border-radius: 50%;
+  border: 1px solid rgba(255, 243, 226, 0.4);
+  background: rgba(16, 34, 48, 0.62);
+  color: #fff; font-size: 14px;
+  display: flex; align-items: center; justify-content: center;
+  backdrop-filter: blur(6px); padding: 0;
+}
+#ds-holidays .ds-vid-cap {
+  position: absolute; left: 16px; right: 16px; bottom: 16px; z-index: 3;
+  color: #F5F8FA; font-size: 14.5px; font-weight: 600; line-height: 1.32;
+}
+#ds-holidays .ds-vid-cap small {
+  display: block; font-size: 11px; font-weight: 600; color: var(--gold);
+  margin-bottom: 3px; text-transform: uppercase; letter-spacing: 0.08em;
+}
+#ds-holidays .ds-vid-dots { display: none; }
+@keyframes dsVidNudge { 0%,100% { transform: translateX(0); } 50% { transform: translateX(5px); } }
+
 /* ================= 3. HOW THE DAY GOES (FULL-BLEED GLIDING PROTRUDING-PHOTO CAROUSEL) ================= */
 #ds-holidays .ds-steps-viewport {
   overflow: hidden;
@@ -688,6 +732,7 @@
   #ds-holidays .ds-animals-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); padding-bottom: 0; }
   #ds-holidays .ds-animal-card:nth-child(n) { transform: none; }
   #ds-holidays .ds-animal-card:nth-child(n):hover { transform: translateY(-4px); }
+  #ds-holidays .ds-vid-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
   #ds-holidays .ds-review-card { flex: 0 0 calc((100% - 18px) / 2); }
 }
 @media (max-width: 820px) {
@@ -701,6 +746,19 @@
   #ds-holidays .ds-brand-name { font-size: 14px; }
   #ds-holidays .ds-phone { font-size: 13.5px; margin-right: 46px; }
   #ds-holidays .ds-animals-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 12px; }
+  #ds-holidays .ds-vid-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+  #ds-holidays .ds-vid-hint { display: inline-flex; align-items: center; gap: 8px; padding: 7px 13px; border-radius: 999px; background: rgba(255,255,255,0.12); color: #fff; font-size: 13px; font-weight: 600; }
+  #ds-holidays .ds-vid-hint-arr { display: inline-block; font-weight: 800; color: var(--gold); animation: dsVidNudge 1.3s ease-in-out infinite; }
+  #ds-holidays .ds-vid-ctrls { display: flex; align-items: center; gap: 8px; }
+  #ds-holidays .ds-vid-count { font-size: 13px; font-weight: 700; color: rgba(255,255,255,0.8); min-width: 34px; text-align: center; }
+  #ds-holidays .ds-vid-nav { width: 36px; height: 36px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,0.28); background: rgba(255,255,255,0.1); color: #fff; font-size: 16px; font-weight: 700; display: flex; align-items: center; justify-content: center; padding: 0; }
+  #ds-holidays .ds-vid-nav:disabled { opacity: 0.35; cursor: default; }
+  #ds-holidays .ds-vid-grid { display: flex; flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; gap: 14px; margin: 0 -18px; padding: 4px 18px 12px; scrollbar-width: none; }
+  #ds-holidays .ds-vid-grid::-webkit-scrollbar { display: none; }
+  #ds-holidays .ds-vid-card { flex: 0 0 80%; max-width: 320px; scroll-snap-align: center; }
+  #ds-holidays .ds-vid-dots { display: flex; justify-content: center; align-items: center; gap: 7px; margin-top: 8px; }
+  #ds-holidays .ds-vid-dot { width: 7px; height: 7px; border-radius: 999px; border: none; padding: 0; background: rgba(255,255,255,0.28); transition: width 0.25s, background 0.25s; }
+  #ds-holidays .ds-vid-dot.active { width: 22px; background: var(--gold); }
   #ds-holidays .ds-review-card { flex: 0 0 84%; min-width: 260px; }
   #ds-holidays .ds-rules-grid,
   #ds-holidays .ds-contacts-grid,
@@ -837,8 +895,77 @@
     </div>
   </section>
 
+  <!-- NORTHERN ETHNO ORNAMENT BAND -->
+  <div class="ds-ethno-band" aria-hidden="true"></div>
+
+  <!-- 2.5 LIVE VIDEOS (4×2 DESKTOP, SWIPE SLIDER MOBILE — LAZY-LOADED & COMPRESSED) -->
+  <section class="ds-sec ds-sec--dark" id="ds-videos">
+    <div class="ds-wrap">
+      <div class="ds-head" style="margin-bottom: 34px;">
+        <h2 class="ds-h2">Как это выглядит на самом деле</h2>
+        <p class="ds-sub">Короткие живые видео с фермы «Дыхание Севера» — без постановки. Нажмите на любой ролик, чтобы включить звук.</p>
+      </div>
+
+      <div class="ds-vid-bar" aria-label="Навигация по видео">
+        <div class="ds-vid-hint"><span>Листайте вправо</span><span class="ds-vid-hint-arr" aria-hidden="true">→</span></div>
+        <div class="ds-vid-ctrls">
+          <button class="ds-vid-nav" type="button" data-vdir="-1" aria-label="Предыдущее видео">←</button>
+          <span class="ds-vid-count" id="dsVidCount">1 / 8</span>
+          <button class="ds-vid-nav" type="button" data-vdir="1" aria-label="Следующее видео">→</button>
+        </div>
+      </div>
+
+      <div class="ds-vid-grid" id="dsVidGrid">
+        <div class="ds-vid-card">
+          <video data-src="https://profootball1987-hub.github.io/fg-videos/ds-videos/ds_01.mp4" poster="https://profootball1987-hub.github.io/fg-videos/ds-videos/ds_01.jpg" muted loop playsinline preload="none"></video>
+          <button class="ds-vid-sound" type="button" aria-label="Включить звук">🔇</button>
+          <div class="ds-vid-cap"><small>Обзор фермы</small>Заходим в «Дыхание Севера»</div>
+        </div>
+        <div class="ds-vid-card">
+          <video data-src="https://profootball1987-hub.github.io/fg-videos/ds-videos/ds_02.mp4" poster="https://profootball1987-hub.github.io/fg-videos/ds-videos/ds_02.jpg" muted loop playsinline preload="none"></video>
+          <button class="ds-vid-sound" type="button" aria-label="Включить звук">🔇</button>
+          <div class="ds-vid-cap"><small>Впечатления</small>Первые эмоции на зимней ферме</div>
+        </div>
+        <div class="ds-vid-card">
+          <video data-src="https://profootball1987-hub.github.io/fg-videos/ds-videos/ds_03.mp4" poster="https://profootball1987-hub.github.io/fg-videos/ds-videos/ds_03.jpg" muted loop playsinline preload="none"></video>
+          <button class="ds-vid-sound" type="button" aria-label="Включить звук">🔇</button>
+          <div class="ds-vid-cap"><small>Живое видео</small>Обнимашки в вольере с собаками</div>
+        </div>
+        <div class="ds-vid-card">
+          <video data-src="https://profootball1987-hub.github.io/fg-videos/ds-videos/ds_04.mp4" poster="https://profootball1987-hub.github.io/fg-videos/ds-videos/ds_04.jpg" muted loop playsinline preload="none"></video>
+          <button class="ds-vid-sound" type="button" aria-label="Включить звук">🔇</button>
+          <div class="ds-vid-cap"><small>Живое видео</small>Кормим козочку с рук</div>
+        </div>
+        <div class="ds-vid-card">
+          <video data-src="https://profootball1987-hub.github.io/fg-videos/ds-videos/ds_05.mp4" poster="https://profootball1987-hub.github.io/fg-videos/ds-videos/ds_05.jpg" muted loop playsinline preload="none"></video>
+          <button class="ds-vid-sound" type="button" aria-label="Включить звук">🔇</button>
+          <div class="ds-vid-cap"><small>Живое видео</small>Северные олени вблизи</div>
+        </div>
+        <div class="ds-vid-card">
+          <video data-src="https://profootball1987-hub.github.io/fg-videos/ds-videos/ds_06.mp4" poster="https://profootball1987-hub.github.io/fg-videos/ds-videos/ds_06.jpg" muted loop playsinline preload="none"></video>
+          <button class="ds-vid-sound" type="button" aria-label="Включить звук">🔇</button>
+          <div class="ds-vid-cap"><small>Живое видео</small>Кормим оленя ягелем с рук</div>
+        </div>
+        <div class="ds-vid-card">
+          <video data-src="https://profootball1987-hub.github.io/fg-videos/ds-videos/ds_07.mp4" poster="https://profootball1987-hub.github.io/fg-videos/ds-videos/ds_07.jpg" muted loop playsinline preload="none"></video>
+          <button class="ds-vid-sound" type="button" aria-label="Включить звук">🔇</button>
+          <div class="ds-vid-cap"><small>Живое видео</small>Пушистый енотик в домике</div>
+        </div>
+        <div class="ds-vid-card">
+          <video data-src="https://profootball1987-hub.github.io/fg-videos/ds-videos/ds_08.mp4" poster="https://profootball1987-hub.github.io/fg-videos/ds-videos/ds_08.jpg" muted loop playsinline preload="none"></video>
+          <button class="ds-vid-sound" type="button" aria-label="Включить звук">🔇</button>
+          <div class="ds-vid-cap"><small>Живое видео</small>Ласковые хаски встречают у входа</div>
+        </div>
+      </div>
+      <div class="ds-vid-dots" id="dsVidDots" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- NORTHERN ETHNO ORNAMENT BAND -->
+  <div class="ds-ethno-band" aria-hidden="true"></div>
+
   <!-- 3. HOW THE DAY GOES (DARK ETHNO ISLAND — EXACT ФГ STRUCTURE) -->
-  <section class="ds-sec ds-sec--light" id="ds-program" style="padding-top: 10px;">
+  <section class="ds-sec ds-sec--light" id="ds-program">
     <div class="ds-wrap">
       <div class="ds-island">
         <div class="ds-head" style="margin-bottom: 24px;">
@@ -1601,6 +1728,95 @@
   if(stepsTrack){
     stepsTrack.innerHTML += stepsTrack.innerHTML;
   }
+
+  // Lazy-loaded Video Reels (0 MB on initial load, smooth mobile slider, click to toggle sound)
+  (function(){
+    var grid = root.querySelector('#dsVidGrid');
+    if(!grid) return;
+    var cards = Array.prototype.slice.call(grid.querySelectorAll('.ds-vid-card'));
+    var countEl = root.querySelector('#dsVidCount');
+    var dotsWrap = root.querySelector('#dsVidDots');
+    var prevBtn = root.querySelector('.ds-vid-nav[data-vdir="-1"]');
+    var nextBtn = root.querySelector('.ds-vid-nav[data-vdir="1"]');
+    var curIdx = 0;
+
+    function ensureSrc(v){ if(!v.getAttribute('src') && v.dataset.src){ v.src = v.dataset.src; } }
+    function playVid(v){ ensureSrc(v); var p = v.play(); if(p && p.catch) p.catch(function(){}); }
+    function muteAll(){
+      cards.forEach(function(c){
+        var v = c.querySelector('video'), b = c.querySelector('.ds-vid-sound');
+        if(v) v.muted = true;
+        if(b) b.textContent = '🔇';
+      });
+    }
+    function pauseOthers(keep){
+      cards.forEach(function(c){
+        var v = c.querySelector('video');
+        if(v && v !== keep && !v.paused) v.pause();
+      });
+    }
+
+    cards.forEach(function(card){
+      var v = card.querySelector('video'), btn = card.querySelector('.ds-vid-sound');
+      card.addEventListener('click', function(){
+        var wantSound = v.muted;
+        muteAll();
+        if(window.innerWidth <= 820) pauseOthers(v);
+        playVid(v);
+        if(wantSound){ v.muted = false; btn.textContent = '🔊'; }
+      });
+    });
+
+    if('IntersectionObserver' in window){
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(en){
+          var v = en.target.querySelector('video');
+          if(!v) return;
+          if(window.innerWidth <= 820){ if(!en.isIntersecting && !v.paused) v.pause(); return; }
+          if(en.isIntersecting){ playVid(v); } else if(!v.paused){ v.pause(); }
+        });
+      }, { rootMargin: '120px 0px', threshold: 0.25 });
+      cards.forEach(function(c){ io.observe(c); });
+    }
+
+    var dots = cards.map(function(_, idx){
+      var d = document.createElement('button');
+      d.type = 'button';
+      d.className = 'ds-vid-dot' + (idx === 0 ? ' active' : '');
+      d.addEventListener('click', function(){ scrollToVid(idx); });
+      if(dotsWrap) dotsWrap.appendChild(d);
+      return d;
+    });
+    function updateVidUI(idx){
+      curIdx = Math.max(0, Math.min(cards.length - 1, idx));
+      if(countEl) countEl.textContent = (curIdx + 1) + ' / ' + cards.length;
+      if(prevBtn) prevBtn.disabled = curIdx === 0;
+      if(nextBtn) nextBtn.disabled = curIdx === cards.length - 1;
+      dots.forEach(function(d, i){ d.classList.toggle('active', i === curIdx); });
+    }
+    function scrollToVid(idx){
+      var target = cards[Math.max(0, Math.min(cards.length - 1, idx))];
+      if(!target) return;
+      grid.scrollTo({ left: target.offsetLeft - (grid.clientWidth - target.clientWidth) / 2, behavior: 'smooth' });
+    }
+    if(prevBtn) prevBtn.addEventListener('click', function(){ scrollToVid(curIdx - 1); });
+    if(nextBtn) nextBtn.addEventListener('click', function(){ scrollToVid(curIdx + 1); });
+
+    var raf = 0;
+    grid.addEventListener('scroll', function(){
+      if(raf) return;
+      raf = requestAnimationFrame(function(){
+        raf = 0;
+        var center = grid.scrollLeft + grid.clientWidth / 2, best = 0, bestDist = Infinity;
+        cards.forEach(function(c, i){
+          var dist = Math.abs((c.offsetLeft + c.clientWidth / 2) - center);
+          if(dist < bestDist){ bestDist = dist; best = i; }
+        });
+        if(best !== curIdx){ muteAll(); if(window.innerWidth <= 820) pauseOthers(null); updateVidUI(best); }
+      });
+    }, { passive: true });
+    updateVidUI(0);
+  })();
 
   // Reviews carousel arrows
   var revTrack = root.querySelector('#dsRevTrack');
